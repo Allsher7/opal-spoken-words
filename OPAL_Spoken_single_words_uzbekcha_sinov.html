@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="author" content="Rahimov Alisher">
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
+<title>OPAL: Spoken single words — oʻzbekcha tarjima · Rahimov Alisher · AWA</title>
+<style>
+:root{--bg:#f7f5f0;--card:#fffdf9;--ink:#1d2320;--soft:#4a524d;--mute:#7b8079;--rule:#e4dfd3;--g:#2b5b46;--g2:#e5eee8;--serif:Georgia,"Source Serif 4","Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.bar{position:sticky;top:0;z-index:20;background:rgba(247,245,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{font:600 15px var(--serif);margin-right:auto;white-space:nowrap}
+.brand small{display:block;font:500 11px var(--sans);color:var(--mute);letter-spacing:.04em}
+.s{position:relative}
+.s input{width:300px;max-width:100%;padding:9px 12px 9px 34px;border:1px solid var(--rule);border-radius:10px;background:var(--card);font:14px var(--sans);color:var(--ink);outline:none}
+.s input:focus{border-color:var(--g);box-shadow:0 0 0 3px var(--g2)}
+.s:before{content:"";position:absolute;left:12px;top:50%;width:10px;height:10px;border:2px solid var(--mute);border-radius:50%;transform:translateY(-65%)}
+.s:after{content:"";position:absolute;left:23px;top:58%;width:6px;height:2px;background:var(--mute);transform:rotate(45deg)}
+.count{font-size:13px;color:var(--soft);white-space:nowrap}.count b{color:var(--g)}
+.btn{padding:9px 14px;border:0;border-radius:10px;background:var(--g);color:#fff;font:600 13px var(--sans);cursor:pointer}
+.btn:hover{background:#224a39}
+.hero{padding:48px 0 22px}
+.eyebrow{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--g)}
+h1{font:700 clamp(28px,4.6vw,44px)/1.12 var(--serif);margin:10px 0 8px;letter-spacing:-.01em}
+.sub{font:500 18px/1.5 var(--serif);color:var(--soft);margin:0 0 16px}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:960px;margin:0 0 18px}
+.intro p{margin:0;font-size:14px;color:var(--mute)}.intro p.uz{color:var(--soft)}
+.copyn{margin:0 0 20px;max-width:860px;border:1px solid var(--rule);border-left:4px solid var(--g);background:var(--card);border-radius:12px;padding:14px 18px}
+.copyn b{display:block;font:600 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--g);margin-bottom:5px}
+.copyn p{margin:0;font:500 15px/1.6 var(--serif)}
+.stats{display:flex;gap:10px;flex-wrap:wrap}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:10px 16px}
+.stat b{display:block;font:700 22px var(--serif)}.stat span{font-size:12px;color:var(--mute)}
+.filters{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px 18px;margin:8px 0 6px}
+.fr{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;padding:6px 0}
+.fr+.fr{border-top:1px solid var(--rule)}
+.fl{font:600 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);min-width:84px}
+.ch{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+.chip{padding:5px 11px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--ink);font:600 12.5px var(--sans);cursor:pointer}
+.chip:hover{border-color:var(--g)}
+.chip.on{background:var(--g);border-color:var(--g);color:#fff}
+.chip.az{min-width:30px;padding:4px 7px;text-align:center;font-size:12px}
+.reset{background:none;border:0;color:var(--g);font:600 13px var(--sans);cursor:pointer;text-decoration:underline;padding:4px 0}
+.level{padding-top:30px}
+.lh{display:flex;align-items:baseline;gap:12px;border-top:2px solid var(--g);padding-top:12px;margin-bottom:6px}
+.lh h2{font:700 28px var(--serif);margin:0;color:var(--g)}.cnt{color:var(--mute);font-size:13px}
+.cols{column-width:400px;column-gap:44px;column-rule:1px solid var(--rule)}
+.e{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:14px;padding:6px 2px;border-bottom:1px solid var(--rule);break-inside:avoid}
+.w b{font-weight:600}.w i{font-size:12.5px;color:var(--g);margin-left:4px}
+.t{color:var(--soft)}
+.empty{display:none;text-align:center;color:var(--mute);padding:60px 0}
+footer{margin-top:56px;border-top:1px solid var(--rule);padding:24px 0 40px;font-size:12px;color:var(--mute)}
+footer p{margin:2px 0}footer .who{font:600 13px var(--serif);color:var(--ink)}
+footer details{margin-top:10px;max-width:860px}footer summary{cursor:pointer;color:var(--g);font-weight:600}
+@media(max-width:700px){.wrap{padding:0 16px}.intro{grid-template-columns:1fr;gap:10px}.s{flex:1 1 100%;order:3}.s input{width:100%}.brand{flex:1}.fl{min-width:100%}.e{grid-template-columns:1fr;gap:2px}.hero{padding-top:30px}}
+@media print{
+@page{size:A4;margin:13mm 12mm}
+html{font-size:9pt}body{background:#fff;font-size:8.6pt;line-height:1.3;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.bar .s,.bar .count,.btn,.filters,.empty{display:none!important}
+.bar{position:static;background:none;border:0;backdrop-filter:none}.bar .wrap{padding:0 0 6px}
+.wrap{max-width:none;padding:0}.hero{padding:0 0 6px}h1{font-size:20pt;margin:4px 0}.sub{font-size:10pt;margin-bottom:6px}
+.intro{gap:14px;margin-bottom:6px}.intro p{font-size:7.6pt}
+.copyn{margin:0 0 8px;padding:6px 10px;border-radius:6px;max-width:none}.copyn b{font-size:6.5pt;margin-bottom:2px}.copyn p{font-size:8pt;line-height:1.4}
+.stat{padding:3px 10px}.stat b{font-size:12pt}
+.level{padding-top:10px}.lh{break-after:avoid}.lh h2{font-size:15pt}
+.cols{column-count:2;column-width:auto;column-gap:9mm}
+.e{padding:2.2px 1px;gap:8px}.w i{font-size:7.6pt}
+footer{margin-top:10px;padding:8px 0 0;font-size:7pt}footer details{display:block}footer summary{display:none}
+}
+.brand.awa{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand.awa .awa-i{display:block;flex:none;width:34px;height:34px;border-radius:10px}
+.brand.awa span{line-height:1.2}
+.brand.awa small{display:block;font:500 11px var(--sans);color:var(--mute);letter-spacing:.04em}
+.awa-foot{display:block;width:200px;max-width:60%;height:auto;margin:0 0 12px;border-radius:14px}
+@media print{.awa-foot{width:110px;margin-bottom:6px}.brand.awa .awa-i{width:24px;height:24px}}
+/* ---- Oʻzini sinash: belgilash va yashirish ---- */
+html{scroll-padding-top:150px}
+.e{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) auto}
+.k{appearance:none;-webkit-appearance:none;position:relative;width:22px;height:22px;padding:0;margin:0;border:1.5px solid #ddd8ca;border-radius:50%;background:transparent;cursor:pointer;align-self:center;transition:background .15s,border-color .15s}
+.k:after{content:"";position:absolute;left:50%;top:46%;width:5px;height:10px;border:solid #d6d1c3;border-width:0 2px 2px 0;transform:translate(-50%,-58%) rotate(45deg)}
+.k:hover{border-color:var(--g)}.k:hover:after{border-color:var(--g)}
+.k[aria-pressed=true]{background:var(--g);border-color:var(--g)}.k[aria-pressed=true]:after{border-color:#fff}
+.k:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+.e.mk{background:linear-gradient(90deg,rgba(243,231,180,.38),rgba(243,231,180,0))}
+.bar .tools{padding-top:0}
+.tg{padding:6px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--card);color:var(--ink);font:600 12.5px var(--sans);cursor:pointer}
+.tg:hover{border-color:var(--g)}
+.tg.on{background:var(--g);border-color:var(--g);color:#fff}
+.tg.ghost{border-style:dashed;color:var(--mute)}
+.tg b{font-weight:700}
+.tools .hint{margin-left:auto;color:var(--mute);font-size:12px}
+body.hide-en .e,body.hide-tr .e{cursor:pointer}
+body.hide-en .e:not(.pk) .w b{background:#e1ddd0;color:transparent;border-radius:4px;user-select:none;-webkit-user-select:none}
+body.hide-tr .e:not(.pk) .t{justify-self:start;background:#e1ddd0;color:transparent;border-radius:4px;padding:0 4px;user-select:none;-webkit-user-select:none}
+@media(max-width:640px){.tools .hint{display:none}}
+@media(max-width:700px){.e{grid-template-columns:1fr;position:relative;padding-right:32px}.k{position:absolute;right:2px;top:8px}.tools .hint{display:none}}
+@media print{.tools,.k{display:none!important}.e{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);padding-right:1px}.e.mk{background:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<div class="brand awa" title="AWA — Alisher’s Word Academy"><img class="awa-i" src="data:image/webp;base64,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" width="34" height="34" alt="AWA logotipi"><span>Rahimov Alisher<small>AWA · Alisher’s Word Academy</small></span></div>
+<label class="s"><input id="q" type="search" placeholder="Qidirish: inglizcha soʻz yoki oʻzbekcha tarjima…" autocomplete="off"></label>
+<div class="count">Koʻrsatilmoqda: <b id="shown">600</b> / <span id="tot">600</span></div>
+<button class="btn" onclick="window.print()">Chop etish / PDF</button>
+</div>
+<div class="wrap tools">
+<button class="tg" id="hEn" type="button" aria-pressed="false">Inglizchani yashirish</button>
+<button class="tg" id="hTr" type="button" aria-pressed="false">Tarjimani yashirish</button>
+<button class="tg" id="onlyMk" type="button" aria-pressed="false">Faqat belgilanganlar · <b id="mkc">0</b></button>
+<button class="tg ghost" id="clrMk" type="button">Belgilarni tozalash</button>
+<span class="hint">Yashirilgan qatorni bosib vaqtincha ochish mumkin · ✓ — esdan chiqqan</span>
+</div></div>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow">Oxford University Press · Rahimov Alisher tarjimasi</div>
+<h1>The Oxford Phrasal Academic Lexicon™</h1>
+<p class="sub">OPAL: Spoken single words — oʻzbekcha tarjima</p>
+<div class="intro">
+<p>The Oxford Phrasal Academic Lexicon (OPAL) is a set of four word lists that together provide an essential guide to the most important words and phrases to know in the field of English for Academic Purposes (EAP). This list gives the 600 most important words in academic speaking, divided into six sublists of 100 words each, with the most important words in Sublist 1.</p>
+<p class="uz">Oxford Phrasal Academic Lexicon (OPAL) — toʻrtta lugʻat roʻyxatidan iborat toʻplam boʻlib, akademik maqsadlar uchun ingliz tili (EAP) sohasida bilish kerak boʻlgan eng muhim soʻz va iboralar boʻyicha asosiy qoʻllanma vazifasini bajaradi. Ushbu roʻyxatda akademik ogʻzaki nutqdagi eng muhim 600 ta soʻz berilgan: ular har biri 100 tadan oltita kichik roʻyxatga (sublist) boʻlingan, eng muhim soʻzlar 1-sublistda.</p>
+</div>
+<aside class="copyn" role="note" aria-label="Mualliflik va ilm odobi"><b>Mualliflik va ilm odobi</b><p>Ushbu oʻzbekcha tarjimalar muallifi — Rahimov Alisher (AWA — Alisher’s Word Academy). Materialni soxtalashtirish, oʻzgartirib yoki ruxsatsiz nusxalash va tarqatish mumkin emas. Ilmni halol yoʻl bilan olish va muallifning haqiga rioya qilish — ham dunyoviy qoidaning, ham islomiy odobning talabidir.</p></aside>
+<div class="stats"><div class="stat"><b>600</b><span>jami soʻz</span></div><div class="stat"><b>6</b><span>sublist (har biri 100 ta)</span></div><div class="stat"><b id="shown2">600</b><span>koʻrsatilmoqda</span></div></div>
+</section>
+<section class="level" id="sublist-1" data-s="1"><header class="lh"><h2>Sublist 1</h2><span class="cnt">100 ta</span></header><div class="cols">
+<div class="e" data-s="1" data-p="n" data-l="a"><div class="w"><b>action</b> <i>n.</i></div><div class="t">harakat; chora</div></div>
+<div class="e" data-s="1" data-p="adv" data-l="a"><div class="w"><b>also</b> <i>adv.</i></div><div class="t">ham</div></div>
+<div class="e" data-s="1" data-p="n" data-l="a"><div class="w"><b>analysis</b> <i>n.</i></div><div class="t">tahlil</div></div>
+<div class="e" data-s="1" data-p="n" data-l="a"><div class="w"><b>approach</b> <i>n.</i></div><div class="t">yondashuv</div></div>
+<div class="e" data-s="1" data-p="v" data-l="a"><div class="w"><b>argue</b> <i>v.</i></div><div class="t">dalil keltirmoq; bahslashmoq</div></div>
+<div class="e" data-s="1" data-p="n" data-l="a"><div class="w"><b>argument</b> <i>n.</i></div><div class="t">dalil; bahs</div></div>
+<div class="e" data-s="1" data-p="n" data-l="a"><div class="w"><b>assumption</b> <i>n.</i></div><div class="t">faraz</div></div>
+<div class="e" data-s="1" data-p="adv" data-l="b"><div class="w"><b>basically</b> <i>adv.</i></div><div class="t">asosan</div></div>
+<div class="e" data-s="1" data-p="linking v" data-l="b"><div class="w"><b>become</b> <i>linking v.</i></div><div class="t">aylanmoq; boʻlmoq</div></div>
+<div class="e" data-s="1" data-p="prep" data-l="b"><div class="w"><b>between</b> <i>prep.</i></div><div class="t">oʻrtasida</div></div>
+<div class="e" data-s="1" data-p="n" data-l="c"><div class="w"><b>case</b> <i>n.</i></div><div class="t">holat</div></div>
+<div class="e" data-s="1" data-p="n" data-l="c"><div class="w"><b>context</b> <i>n.</i></div><div class="t">kontekst</div></div>
+<div class="e" data-s="1" data-p="n v" data-l="c"><div class="w"><b>control</b> <i>n., v.</i></div><div class="t">nazorat; nazorat qilmoq</div></div>
+<div class="e" data-s="1" data-p="n" data-l="c"><div class="w"><b>country</b> <i>n.</i></div><div class="t">mamlakat</div></div>
+<div class="e" data-s="1" data-p="n" data-l="c"><div class="w"><b>culture</b> <i>n.</i></div><div class="t">madaniyat</div></div>
+<div class="e" data-s="1" data-p="n" data-l="d"><div class="w"><b>data</b> <i>n.</i></div><div class="t">maʼlumotlar</div></div>
+<div class="e" data-s="1" data-p="v" data-l="d"><div class="w"><b>define</b> <i>v.</i></div><div class="t">taʼriflamoq</div></div>
+<div class="e" data-s="1" data-p="n" data-l="d"><div class="w"><b>definition</b> <i>n.</i></div><div class="t">taʼrif</div></div>
+<div class="e" data-s="1" data-p="n" data-l="d"><div class="w"><b>demand</b> <i>n.</i></div><div class="t">talab; talab qilmoq</div></div>
+<div class="e" data-s="1" data-p="n v" data-l="d"><div class="w"><b>design</b> <i>n., v.</i></div><div class="t">dizayn; loyihalamoq</div></div>
+<div class="e" data-s="1" data-p="v" data-l="d"><div class="w"><b>develop</b> <i>v.</i></div><div class="t">rivojlantirmoq; rivojlanmoq</div></div>
+<div class="e" data-s="1" data-p="n" data-l="d"><div class="w"><b>diagram</b> <i>n.</i></div><div class="t">diagramma</div></div>
+<div class="e" data-s="1" data-p="n" data-l="d"><div class="w"><b>difference</b> <i>n.</i></div><div class="t">farq</div></div>
+<div class="e" data-s="1" data-p="adj" data-l="d"><div class="w"><b>different</b> <i>adj.</i></div><div class="t">farqli; turli</div></div>
+<div class="e" data-s="1" data-p="n" data-l="d"><div class="w"><b>direction</b> <i>n.</i></div><div class="t">yoʻnalish; rahbarlik</div></div>
+<div class="e" data-s="1" data-p="adj" data-l="e"><div class="w"><b>economic</b> <i>adj.</i></div><div class="t">iqtisodiy</div></div>
+<div class="e" data-s="1" data-p="n" data-l="e"><div class="w"><b>effect</b> <i>n.</i></div><div class="t">taʼsir; oqibat</div></div>
+<div class="e" data-s="1" data-p="adj n v" data-l="e"><div class="w"><b>equal</b> <i>adj., n., v.</i></div><div class="t">teng; teng boʻlmoq</div></div>
+<div class="e" data-s="1" data-p="n" data-l="e"><div class="w"><b>error</b> <i>n.</i></div><div class="t">xato</div></div>
+<div class="e" data-s="1" data-p="adv" data-l="e"><div class="w"><b>essentially</b> <i>adv.</i></div><div class="t">asosan</div></div>
+<div class="e" data-s="1" data-p="n" data-l="e"><div class="w"><b>example</b> <i>n.</i></div><div class="t">misol</div></div>
+<div class="e" data-s="1" data-p="n" data-l="e"><div class="w"><b>experiment</b> <i>n.</i></div><div class="t">eksperiment</div></div>
+<div class="e" data-s="1" data-p="n" data-l="f"><div class="w"><b>factor</b> <i>n.</i></div><div class="t">omil</div></div>
+<div class="e" data-s="1" data-p="n" data-l="f"><div class="w"><b>failure</b> <i>n.</i></div><div class="t">muvaffaqiyatsizlik; nosozlik</div></div>
+<div class="e" data-s="1" data-p="n v" data-l="f"><div class="w"><b>focus</b> <i>n., v.</i></div><div class="t">eʼtibor markazi; eʼtibor qaratmoq</div></div>
+<div class="e" data-s="1" data-p="n v" data-l="f"><div class="w"><b>form</b> <i>n., v.</i></div><div class="t">shakl; shakllantirmoq</div></div>
+<div class="e" data-s="1" data-p="n v" data-l="f"><div class="w"><b>function</b> <i>n., v.</i></div><div class="t">funksiya; ishlamoq</div></div>
+<div class="e" data-s="1" data-p="adj" data-l="g"><div class="w"><b>general</b> <i>adj.</i></div><div class="t">umumiy</div></div>
+<div class="e" data-s="1" data-p="n v" data-l="g"><div class="w"><b>group</b> <i>n., v.</i></div><div class="t">guruh; guruhlamoq</div></div>
+<div class="e" data-s="1" data-p="n" data-l="h"><div class="w"><b>handout</b> <i>n.</i></div><div class="t">tarqatma material</div></div>
+<div class="e" data-s="1" data-p="n" data-l="h"><div class="w"><b>history</b> <i>n.</i></div><div class="t">tarix</div></div>
+<div class="e" data-s="1" data-p="adj n" data-l="h"><div class="w"><b>human</b> <i>adj., n.</i></div><div class="t">insoniy; inson</div></div>
+<div class="e" data-s="1" data-p="n" data-l="h"><div class="w"><b>hypothesis</b> <i>n.</i></div><div class="t">gipoteza</div></div>
+<div class="e" data-s="1" data-p="n" data-l="i"><div class="w"><b>idea</b> <i>n.</i></div><div class="t">gʻoya</div></div>
+<div class="e" data-s="1" data-p="adj" data-l="i"><div class="w"><b>important</b> <i>adj.</i></div><div class="t">muhim</div></div>
+<div class="e" data-s="1" data-p="adj n" data-l="i"><div class="w"><b>individual</b> <i>n., adj.</i></div><div class="t">shaxs; yakka</div></div>
+<div class="e" data-s="1" data-p="adj" data-l="i"><div class="w"><b>international</b> <i>adj.</i></div><div class="t">xalqaro</div></div>
+<div class="e" data-s="1" data-p="n" data-l="k"><div class="w"><b>kind</b> <i>n.</i></div><div class="t">tur</div></div>
+<div class="e" data-s="1" data-p="n" data-l="k"><div class="w"><b>knowledge</b> <i>n.</i></div><div class="t">bilim</div></div>
+<div class="e" data-s="1" data-p="n" data-l="l"><div class="w"><b>language</b> <i>n.</i></div><div class="t">til</div></div>
+<div class="e" data-s="1" data-p="n" data-l="l"><div class="w"><b>learning</b> <i>n.</i></div><div class="t">oʻrganish</div></div>
+<div class="e" data-s="1" data-p="n" data-l="l"><div class="w"><b>lecture</b> <i>n.</i></div><div class="t">maʼruza</div></div>
+<div class="e" data-s="1" data-p="n" data-l="l"><div class="w"><b>level</b> <i>n.</i></div><div class="t">daraja</div></div>
+<div class="e" data-s="1" data-p="n" data-l="m"><div class="w"><b>material</b> <i>n.</i></div><div class="t">material; moddiy</div></div>
+<div class="e" data-s="1" data-p="n v" data-l="m"><div class="w"><b>measure</b> <i>n., v.</i></div><div class="t">chora; oʻlchamoq</div></div>
+<div class="e" data-s="1" data-p="n" data-l="m"><div class="w"><b>method</b> <i>n.</i></div><div class="t">usul</div></div>
+<div class="e" data-s="1" data-p="n" data-l="m"><div class="w"><b>model</b> <i>n.</i></div><div class="t">model</div></div>
+<div class="e" data-s="1" data-p="n" data-l="m"><div class="w"><b>movement</b> <i>n.</i></div><div class="t">harakat</div></div>
+<div class="e" data-s="1" data-p="adj" data-l="n"><div class="w"><b>natural</b> <i>adj.</i></div><div class="t">tabiiy</div></div>
+<div class="e" data-s="1" data-p="n" data-l="n"><div class="w"><b>nature</b> <i>n.</i></div><div class="t">tabiat; mohiyat</div></div>
+<div class="e" data-s="1" data-p="v" data-l="o"><div class="w"><b>observe</b> <i>v.</i></div><div class="t">kuzatmoq</div></div>
+<div class="e" data-s="1" data-p="v" data-l="o"><div class="w"><b>occur</b> <i>v.</i></div><div class="t">sodir boʻlmoq</div></div>
+<div class="e" data-s="1" data-p="adj adv exclam" data-l="o"><div class="w"><b>OK</b> <i>exclam., adj., adv.</i></div><div class="t">mayli; xoʻp</div></div>
+<div class="e" data-s="1" data-p="adj" data-l="p"><div class="w"><b>particular</b> <i>adj.</i></div><div class="t">muayyan</div></div>
+<div class="e" data-s="1" data-p="adv" data-l="p"><div class="w"><b>particularly</b> <i>adv.</i></div><div class="t">ayniqsa</div></div>
+<div class="e" data-s="1" data-p="prep" data-l="p"><div class="w"><b>per</b> <i>prep.</i></div><div class="t">har … ga</div></div>
+<div class="e" data-s="1" data-p="n" data-l="p"><div class="w"><b>period</b> <i>n.</i></div><div class="t">davr</div></div>
+<div class="e" data-s="1" data-p="n" data-l="p"><div class="w"><b>phase</b> <i>n.</i></div><div class="t">bosqich</div></div>
+<div class="e" data-s="1" data-p="n" data-l="p"><div class="w"><b>population</b> <i>n.</i></div><div class="t">aholi</div></div>
+<div class="e" data-s="1" data-p="n" data-l="p"><div class="w"><b>principle</b> <i>n.</i></div><div class="t">tamoyil</div></div>
+<div class="e" data-s="1" data-p="n" data-l="p"><div class="w"><b>probability</b> <i>n.</i></div><div class="t">ehtimollik</div></div>
+<div class="e" data-s="1" data-p="n" data-l="p"><div class="w"><b>process</b> <i>n.</i></div><div class="t">jarayon</div></div>
+<div class="e" data-s="1" data-p="n v" data-l="p"><div class="w"><b>produce</b> <i>v., n.</i></div><div class="t">ishlab chiqarmoq; mahsulot</div></div>
+<div class="e" data-s="1" data-p="n" data-l="p"><div class="w"><b>product</b> <i>n.</i></div><div class="t">mahsulot; koʻpaytma</div></div>
+<div class="e" data-s="1" data-p="n" data-l="p"><div class="w"><b>production</b> <i>n.</i></div><div class="t">ishlab chiqarish</div></div>
+<div class="e" data-s="1" data-p="n" data-l="r"><div class="w"><b>rate</b> <i>n.</i></div><div class="t">koʻrsatkich; tezlik</div></div>
+<div class="e" data-s="1" data-p="n" data-l="r"><div class="w"><b>relationship</b> <i>n.</i></div><div class="t">munosabat</div></div>
+<div class="e" data-s="1" data-p="n v" data-l="r"><div class="w"><b>research</b> <i>n., v.</i></div><div class="t">tadqiqot; tadqiq qilmoq</div></div>
+<div class="e" data-s="1" data-p="n" data-l="r"><div class="w"><b>response</b> <i>n.</i></div><div class="t">javob</div></div>
+<div class="e" data-s="1" data-p="n" data-l="s"><div class="w"><b>sense</b> <i>n.</i></div><div class="t">his; maʼno</div></div>
+<div class="e" data-s="1" data-p="n v" data-l="s"><div class="w"><b>set</b> <i>v., n.</i></div><div class="t">belgilamoq; toʻplam</div></div>
+<div class="e" data-s="1" data-p="adj" data-l="s"><div class="w"><b>simple</b> <i>adj.</i></div><div class="t">oddiy</div></div>
+<div class="e" data-s="1" data-p="adv" data-l="s"><div class="w"><b>simply</b> <i>adv.</i></div><div class="t">shunchaki</div></div>
+<div class="e" data-s="1" data-p="adj" data-l="s"><div class="w"><b>social</b> <i>adj.</i></div><div class="t">ijtimoiy</div></div>
+<div class="e" data-s="1" data-p="n" data-l="s"><div class="w"><b>society</b> <i>n.</i></div><div class="t">jamiyat</div></div>
+<div class="e" data-s="1" data-p="n" data-l="s"><div class="w"><b>solution</b> <i>n.</i></div><div class="t">yechim; eritma</div></div>
+<div class="e" data-s="1" data-p="n" data-l="s"><div class="w"><b>source</b> <i>n.</i></div><div class="t">manba</div></div>
+<div class="e" data-s="1" data-p="n v" data-l="s"><div class="w"><b>state</b> <i>n., v.</i></div><div class="t">davlat; bayon qilmoq</div></div>
+<div class="e" data-s="1" data-p="n v" data-l="s"><div class="w"><b>structure</b> <i>n., v.</i></div><div class="t">tuzilma; tuzmoq</div></div>
+<div class="e" data-s="1" data-p="n" data-l="s"><div class="w"><b>student</b> <i>n.</i></div><div class="t">talaba; oʻquvchi</div></div>
+<div class="e" data-s="1" data-p="n v" data-l="s"><div class="w"><b>study</b> <i>n., v.</i></div><div class="t">tadqiqot; oʻrganmoq</div></div>
+<div class="e" data-s="1" data-p="n" data-l="s"><div class="w"><b>system</b> <i>n.</i></div><div class="t">tizim</div></div>
+<div class="e" data-s="1" data-p="n" data-l="t"><div class="w"><b>text</b> <i>n.</i></div><div class="t">matn</div></div>
+<div class="e" data-s="1" data-p="n" data-l="t"><div class="w"><b>theory</b> <i>n.</i></div><div class="t">nazariya</div></div>
+<div class="e" data-s="1" data-p="n" data-l="t"><div class="w"><b>topic</b> <i>n.</i></div><div class="t">mavzu</div></div>
+<div class="e" data-s="1" data-p="n" data-l="t"><div class="w"><b>type</b> <i>n.</i></div><div class="t">tur</div></div>
+<div class="e" data-s="1" data-p="n" data-l="v"><div class="w"><b>value</b> <i>n.</i></div><div class="t">qiymat; qadriyat</div></div>
+<div class="e" data-s="1" data-p="adj n" data-l="v"><div class="w"><b>variable</b> <i>n., adj.</i></div><div class="t">oʻzgaruvchi; oʻzgaruvchan</div></div>
+<div class="e" data-s="1" data-p="n" data-l="w"><div class="w"><b>word</b> <i>n.</i></div><div class="t">soʻz</div></div>
+<div class="e" data-s="1" data-p="n" data-l="w"><div class="w"><b>world</b> <i>n.</i></div><div class="t">dunyo</div></div>
+</div></section>
+<section class="level" id="sublist-2" data-s="2"><header class="lh"><h2>Sublist 2</h2><span class="cnt">100 ta</span></header><div class="cols">
+<div class="e" data-s="2" data-p="adj n" data-l="a"><div class="w"><b>academic</b> <i>adj., n.</i></div><div class="t">akademik; ilmiy</div></div>
+<div class="e" data-s="2" data-p="adv" data-l="a"><div class="w"><b>actually</b> <i>adv.</i></div><div class="t">aslida</div></div>
+<div class="e" data-s="2" data-p="v" data-l="a"><div class="w"><b>analyse</b> <i>v.</i></div><div class="t">tahlil qilmoq</div></div>
+<div class="e" data-s="2" data-p="v" data-l="a"><div class="w"><b>assume</b> <i>v.</i></div><div class="t">faraz qilmoq</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="b"><div class="w"><b>based</b> <i>adj.</i></div><div class="t">asoslangan</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="b"><div class="w"><b>basic</b> <i>adj.</i></div><div class="t">asosiy</div></div>
+<div class="e" data-s="2" data-p="v" data-l="b"><div class="w"><b>begin</b> <i>v.</i></div><div class="t">boshlamoq; boshlanmoq</div></div>
+<div class="e" data-s="2" data-p="n" data-l="b"><div class="w"><b>behaviour</b> <i>n.</i></div><div class="t">xatti-harakat</div></div>
+<div class="e" data-s="2" data-p="n" data-l="b"><div class="w"><b>body</b> <i>n.</i></div><div class="t">tana; jism</div></div>
+<div class="e" data-s="2" data-p="n v" data-l="c"><div class="w"><b>cause</b> <i>n., v.</i></div><div class="t">sabab; keltirib chiqarmoq</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="c"><div class="w"><b>certain</b> <i>adj.</i></div><div class="t">aniq; baʼzi bir</div></div>
+<div class="e" data-s="2" data-p="n v" data-l="c"><div class="w"><b>change</b> <i>n., v.</i></div><div class="t">oʻzgarish; oʻzgartirmoq</div></div>
+<div class="e" data-s="2" data-p="n" data-l="c"><div class="w"><b>class</b> <i>n.</i></div><div class="t">sinf; dars</div></div>
+<div class="e" data-s="2" data-p="n" data-l="c"><div class="w"><b>column</b> <i>n.</i></div><div class="t">ustun</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="c"><div class="w"><b>common</b> <i>adj.</i></div><div class="t">umumiy; keng tarqalgan</div></div>
+<div class="e" data-s="2" data-p="v" data-l="c"><div class="w"><b>compare</b> <i>v.</i></div><div class="t">solishtirmoq</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="c"><div class="w"><b>complex</b> <i>adj.</i></div><div class="t">murakkab</div></div>
+<div class="e" data-s="2" data-p="n" data-l="c"><div class="w"><b>concept</b> <i>n.</i></div><div class="t">tushuncha</div></div>
+<div class="e" data-s="2" data-p="v" data-l="c"><div class="w"><b>concern</b> <i>v.</i></div><div class="t">tegishli boʻlmoq; xavotirga solmoq</div></div>
+<div class="e" data-s="2" data-p="n" data-l="c"><div class="w"><b>condition</b> <i>n.</i></div><div class="t">sharoit; shart</div></div>
+<div class="e" data-s="2" data-p="n" data-l="c"><div class="w"><b>course</b> <i>n.</i></div><div class="t">kurs</div></div>
+<div class="e" data-s="2" data-p="v" data-l="c"><div class="w"><b>create</b> <i>v.</i></div><div class="t">yaratmoq</div></div>
+<div class="e" data-s="2" data-p="n" data-l="d"><div class="w"><b>degree</b> <i>n.</i></div><div class="t">daraja; ilmiy daraja</div></div>
+<div class="e" data-s="2" data-p="v" data-l="d"><div class="w"><b>describe</b> <i>v.</i></div><div class="t">tasvirlamoq</div></div>
+<div class="e" data-s="2" data-p="n" data-l="d"><div class="w"><b>detail</b> <i>n.</i></div><div class="t">tafsilot</div></div>
+<div class="e" data-s="2" data-p="n" data-l="d"><div class="w"><b>development</b> <i>n.</i></div><div class="t">rivojlanish</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="f"><div class="w"><b>final</b> <i>adj.</i></div><div class="t">yakuniy</div></div>
+<div class="e" data-s="2" data-p="n" data-l="e"><div class="w"><b>element</b> <i>n.</i></div><div class="t">unsur</div></div>
+<div class="e" data-s="2" data-p="n" data-l="e"><div class="w"><b>environment</b> <i>n.</i></div><div class="t">atrof-muhit</div></div>
+<div class="e" data-s="2" data-p="n" data-l="e"><div class="w"><b>evidence</b> <i>n.</i></div><div class="t">dalil</div></div>
+<div class="e" data-s="2" data-p="n" data-l="e"><div class="w"><b>exchange</b> <i>n.</i></div><div class="t">almashinuv; almashtirmoq</div></div>
+<div class="e" data-s="2" data-p="v" data-l="e"><div class="w"><b>explain</b> <i>v.</i></div><div class="t">tushuntirmoq</div></div>
+<div class="e" data-s="2" data-p="n" data-l="e"><div class="w"><b>explanation</b> <i>n.</i></div><div class="t">tushuntirish</div></div>
+<div class="e" data-s="2" data-p="n" data-l="f"><div class="w"><b>fact</b> <i>n.</i></div><div class="t">fakt</div></div>
+<div class="e" data-s="2" data-p="n v" data-l="f"><div class="w"><b>flow</b> <i>n., v.</i></div><div class="t">oqim; oqmoq</div></div>
+<div class="e" data-s="2" data-p="n v" data-l="f"><div class="w"><b>force</b> <i>n., v.</i></div><div class="t">kuch; majburlamoq</div></div>
+<div class="e" data-s="2" data-p="v" data-l="g"><div class="w"><b>generate</b> <i>v.</i></div><div class="t">hosil qilmoq</div></div>
+<div class="e" data-s="2" data-p="n" data-l="i"><div class="w"><b>identity</b> <i>n.</i></div><div class="t">kimlik</div></div>
+<div class="e" data-s="2" data-p="n" data-l="i"><div class="w"><b>image</b> <i>n.</i></div><div class="t">tasvir</div></div>
+<div class="e" data-s="2" data-p="n v" data-l="i"><div class="w"><b>influence</b> <i>n., v.</i></div><div class="t">taʼsir; taʼsir qilmoq</div></div>
+<div class="e" data-s="2" data-p="n" data-l="i"><div class="w"><b>information</b> <i>n.</i></div><div class="t">maʼlumot</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="i"><div class="w"><b>interesting</b> <i>adj.</i></div><div class="t">qiziqarli</div></div>
+<div class="e" data-s="2" data-p="n" data-l="i"><div class="w"><b>issue</b> <i>n.</i></div><div class="t">masala; muammo</div></div>
+<div class="e" data-s="2" data-p="n" data-l="l"><div class="w"><b>law</b> <i>n.</i></div><div class="t">qonun; huquq</div></div>
+<div class="e" data-s="2" data-p="v" data-l="l"><div class="w"><b>learn</b> <i>v.</i></div><div class="t">oʻrganmoq</div></div>
+<div class="e" data-s="2" data-p="adv det pron" data-l="l"><div class="w"><b>less</b> <i>det./pron., adv.</i></div><div class="t">kamroq</div></div>
+<div class="e" data-s="2" data-p="modal v" data-l="m"><div class="w"><b>may</b> <i>modal v.</i></div><div class="t">…ishi mumkin</div></div>
+<div class="e" data-s="2" data-p="n" data-l="m"><div class="w"><b>means</b> <i>n.</i></div><div class="t">vosita</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="m"><div class="w"><b>modern</b> <i>adj.</i></div><div class="t">zamonaviy</div></div>
+<div class="e" data-s="2" data-p="n" data-l="n"><div class="w"><b>notion</b> <i>n.</i></div><div class="t">tushuncha</div></div>
+<div class="e" data-s="2" data-p="n" data-l="o"><div class="w"><b>object</b> <i>n.</i></div><div class="t">obyekt; narsa</div></div>
+<div class="e" data-s="2" data-p="adv" data-l="o"><div class="w"><b>often</b> <i>adv.</i></div><div class="t">tez-tez</div></div>
+<div class="e" data-s="2" data-p="n" data-l="o"><div class="w"><b>output</b> <i>n.</i></div><div class="t">mahsulot; natija</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="p"><div class="w"><b>possible</b> <i>adj.</i></div><div class="t">mumkin</div></div>
+<div class="e" data-s="2" data-p="n" data-l="p"><div class="w"><b>power</b> <i>n.</i></div><div class="t">kuch; hokimiyat</div></div>
+<div class="e" data-s="2" data-p="n" data-l="p"><div class="w"><b>practice</b> <i>n.</i></div><div class="t">amaliyot</div></div>
+<div class="e" data-s="2" data-p="n" data-l="p"><div class="w"><b>pressure</b> <i>n.</i></div><div class="t">bosim</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="p"><div class="w"><b>primary</b> <i>adj.</i></div><div class="t">asosiy; birlamchi</div></div>
+<div class="e" data-s="2" data-p="n" data-l="p"><div class="w"><b>problem</b> <i>n.</i></div><div class="t">muammo</div></div>
+<div class="e" data-s="2" data-p="n v" data-l="q"><div class="w"><b>question</b> <i>n., v.</i></div><div class="t">savol; shubha ostiga qoʻymoq</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="r"><div class="w"><b>random</b> <i>adj.</i></div><div class="t">tasodifiy</div></div>
+<div class="e" data-s="2" data-p="n" data-l="r"><div class="w"><b>range</b> <i>n.</i></div><div class="t">diapazon; oraliq</div></div>
+<div class="e" data-s="2" data-p="adv" data-l="r"><div class="w"><b>rather</b> <i>adv.</i></div><div class="t">ancha; aksincha</div></div>
+<div class="e" data-s="2" data-p="n" data-l="r"><div class="w"><b>reading</b> <i>n.</i></div><div class="t">oʻqish</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="r"><div class="w"><b>real</b> <i>adj.</i></div><div class="t">haqiqiy</div></div>
+<div class="e" data-s="2" data-p="n" data-l="r"><div class="w"><b>reason</b> <i>n.</i></div><div class="t">sabab</div></div>
+<div class="e" data-s="2" data-p="v" data-l="r"><div class="w"><b>recognize</b> <i>v.</i></div><div class="t">tanimoq; eʼtirof etmoq</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="r"><div class="w"><b>related</b> <i>adj.</i></div><div class="t">bogʻliq</div></div>
+<div class="e" data-s="2" data-p="n" data-l="r"><div class="w"><b>relation</b> <i>n.</i></div><div class="t">aloqa</div></div>
+<div class="e" data-s="2" data-p="adv" data-l="r"><div class="w"><b>relatively</b> <i>adv.</i></div><div class="t">nisbatan</div></div>
+<div class="e" data-s="2" data-p="v" data-l="r"><div class="w"><b>represent</b> <i>v.</i></div><div class="t">ifodalamoq</div></div>
+<div class="e" data-s="2" data-p="n v" data-l="r"><div class="w"><b>result</b> <i>n., v.</i></div><div class="t">natija; kelib chiqmoq</div></div>
+<div class="e" data-s="2" data-p="n" data-l="r"><div class="w"><b>role</b> <i>n.</i></div><div class="t">rol</div></div>
+<div class="e" data-s="2" data-p="n" data-l="s"><div class="w"><b>science</b> <i>n.</i></div><div class="t">fan</div></div>
+<div class="e" data-s="2" data-p="n" data-l="s"><div class="w"><b>seminar</b> <i>n.</i></div><div class="t">seminar, amaliy mashgʻulot</div></div>
+<div class="e" data-s="2" data-p="n" data-l="s"><div class="w"><b>series</b> <i>n.</i></div><div class="t">seriya; qator</div></div>
+<div class="e" data-s="2" data-p="n v" data-l="s"><div class="w"><b>shape</b> <i>n., v.</i></div><div class="t">shakl; shakl bermoq</div></div>
+<div class="e" data-s="2" data-p="n" data-l="s"><div class="w"><b>slide</b> <i>n.</i></div><div class="t">slayd</div></div>
+<div class="e" data-s="2" data-p="conj" data-l="s"><div class="w"><b>so</b> <i>conj.</i></div><div class="t">shuning uchun</div></div>
+<div class="e" data-s="2" data-p="n v" data-l="s"><div class="w"><b>sort</b> <i>n., v.</i></div><div class="t">tur; saralamoq</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="s"><div class="w"><b>specific</b> <i>adj.</i></div><div class="t">aniq</div></div>
+<div class="e" data-s="2" data-p="n" data-l="s"><div class="w"><b>stage</b> <i>n.</i></div><div class="t">bosqich</div></div>
+<div class="e" data-s="2" data-p="n" data-l="s"><div class="w"><b>strategy</b> <i>n.</i></div><div class="t">strategiya</div></div>
+<div class="e" data-s="2" data-p="n v" data-l="t"><div class="w"><b>talk</b> <i>v., n.</i></div><div class="t">gaplashmoq; suhbat</div></div>
+<div class="e" data-s="2" data-p="n" data-l="t"><div class="w"><b>technology</b> <i>n.</i></div><div class="t">texnologiya</div></div>
+<div class="e" data-s="2" data-p="v" data-l="t"><div class="w"><b>tend</b> <i>v.</i></div><div class="t">moyil boʻlmoq</div></div>
+<div class="e" data-s="2" data-p="n" data-l="t"><div class="w"><b>term</b> <i>n.</i></div><div class="t">atama; muddat</div></div>
+<div class="e" data-s="2" data-p="n" data-l="t"><div class="w"><b>terms</b> <i>n.</i></div><div class="t">shartlar; jihatlar</div></div>
+<div class="e" data-s="2" data-p="n v" data-l="t"><div class="w"><b>test</b> <i>n., v.</i></div><div class="t">sinov; sinab koʻrmoq</div></div>
+<div class="e" data-s="2" data-p="adv" data-l="t"><div class="w"><b>therefore</b> <i>adv.</i></div><div class="t">shuning uchun</div></div>
+<div class="e" data-s="2" data-p="n" data-l="t"><div class="w"><b>thought</b> <i>n.</i></div><div class="t">fikr</div></div>
+<div class="e" data-s="2" data-p="n" data-l="t"><div class="w"><b>treatment</b> <i>n.</i></div><div class="t">davolash; ishlov</div></div>
+<div class="e" data-s="2" data-p="v" data-l="u"><div class="w"><b>understand</b> <i>v.</i></div><div class="t">tushunmoq</div></div>
+<div class="e" data-s="2" data-p="n v" data-l="u"><div class="w"><b>use</b> <i>v., n.</i></div><div class="t">foydalanmoq; foydalanish</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="u"><div class="w"><b>useful</b> <i>adj.</i></div><div class="t">foydali</div></div>
+<div class="e" data-s="2" data-p="adj" data-l="v"><div class="w"><b>various</b> <i>adj.</i></div><div class="t">turli</div></div>
+<div class="e" data-s="2" data-p="n" data-l="v"><div class="w"><b>volume</b> <i>n.</i></div><div class="t">hajm; tovush balandligi</div></div>
+<div class="e" data-s="2" data-p="adj n" data-l="w"><div class="w"><b>whole</b> <i>adj., n.</i></div><div class="t">butun</div></div>
+<div class="e" data-s="2" data-p="prep" data-l="w"><div class="w"><b>within</b> <i>prep.</i></div><div class="t">doirasida</div></div>
+<div class="e" data-s="2" data-p="v" data-l="w"><div class="w"><b>write</b> <i>v.</i></div><div class="t">yozmoq</div></div>
+</div></section>
+<section class="level" id="sublist-3" data-s="3"><header class="lh"><h2>Sublist 3</h2><span class="cnt">100 ta</span></header><div class="cols">
+<div class="e" data-s="3" data-p="prep" data-l="a"><div class="w"><b>according to</b> <i>prep.</i></div><div class="t">… ga koʻra</div></div>
+<div class="e" data-s="3" data-p="n v" data-l="a"><div class="w"><b>account</b> <i>n., v.</i></div><div class="t">hisob; tushuntirmoq</div></div>
+<div class="e" data-s="3" data-p="n v" data-l="a"><div class="w"><b>aim</b> <i>n., v.</i></div><div class="t">maqsad; intilmoq</div></div>
+<div class="e" data-s="3" data-p="adv" data-l="a"><div class="w"><b>almost</b> <i>adv.</i></div><div class="t">deyarli</div></div>
+<div class="e" data-s="3" data-p="n v" data-l="a"><div class="w"><b>amount</b> <i>n., v.</i></div><div class="t">miqdor; (…ga) yetmoq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="a"><div class="w"><b>aspect</b> <i>n.</i></div><div class="t">jihat</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="a"><div class="w"><b>associated</b> <i>adj.</i></div><div class="t">bogʻliq</div></div>
+<div class="e" data-s="3" data-p="n v" data-l="a"><div class="w"><b>attempt</b> <i>n., v.</i></div><div class="t">urinish, urinmoq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="a"><div class="w"><b>attitude</b> <i>n.</i></div><div class="t">munosabat</div></div>
+<div class="e" data-s="3" data-p="n" data-l="b"><div class="w"><b>barrier</b> <i>n.</i></div><div class="t">toʻsiq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="b"><div class="w"><b>beginning</b> <i>n.</i></div><div class="t">boshlanish</div></div>
+<div class="e" data-s="3" data-p="v" data-l="c"><div class="w"><b>call</b> <i>v.</i></div><div class="t">chaqirmoq; qoʻngʻiroq qilmoq</div></div>
+<div class="e" data-s="3" data-p="adj n" data-l="c"><div class="w"><b>characteristic</b> <i>n., adj.</i></div><div class="t">xususiyat; xos</div></div>
+<div class="e" data-s="3" data-p="adj n" data-l="c"><div class="w"><b>classic</b> <i>adj., n.</i></div><div class="t">klassik; mumtoz asar</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="c"><div class="w"><b>classical</b> <i>adj.</i></div><div class="t">klassik</div></div>
+<div class="e" data-s="3" data-p="adv" data-l="c"><div class="w"><b>clearly</b> <i>adv.</i></div><div class="t">aniq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="c"><div class="w"><b>combination</b> <i>n.</i></div><div class="t">birikma</div></div>
+<div class="e" data-s="3" data-p="adv" data-l="c"><div class="w"><b>completely</b> <i>adv.</i></div><div class="t">butunlay</div></div>
+<div class="e" data-s="3" data-p="n" data-l="c"><div class="w"><b>component</b> <i>n.</i></div><div class="t">tarkibiy qism</div></div>
+<div class="e" data-s="3" data-p="n v" data-l="c"><div class="w"><b>conflict</b> <i>n., v.</i></div><div class="t">ziddiyat; zid boʻlmoq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="c"><div class="w"><b>consequence</b> <i>n.</i></div><div class="t">oqibat</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="c"><div class="w"><b>cultural</b> <i>adj.</i></div><div class="t">madaniy</div></div>
+<div class="e" data-s="3" data-p="v" data-l="d"><div class="w"><b>derive</b> <i>v.</i></div><div class="t">kelib chiqmoq; keltirib chiqarmoq</div></div>
+<div class="e" data-s="3" data-p="adv" data-l="d"><div class="w"><b>directly</b> <i>adv.</i></div><div class="t">bevosita</div></div>
+<div class="e" data-s="3" data-p="n" data-l="d"><div class="w"><b>distinction</b> <i>n.</i></div><div class="t">farq</div></div>
+<div class="e" data-s="3" data-p="v" data-l="d"><div class="w"><b>divide</b> <i>v.</i></div><div class="t">boʻlmoq; ajratmoq</div></div>
+<div class="e" data-s="3" data-p="v" data-l="e"><div class="w"><b>enter</b> <i>v.</i></div><div class="t">kirmoq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="e"><div class="w"><b>entry</b> <i>n.</i></div><div class="t">kirish; yozuv</div></div>
+<div class="e" data-s="3" data-p="v" data-l="e"><div class="w"><b>establish</b> <i>v.</i></div><div class="t">oʻrnatmoq; asos solmoq</div></div>
+<div class="e" data-s="3" data-p="v" data-l="e"><div class="w"><b>exist</b> <i>v.</i></div><div class="t">mavjud boʻlmoq, yashamoq</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="f"><div class="w"><b>famous</b> <i>adj.</i></div><div class="t">mashhur</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="f"><div class="w"><b>foreign</b> <i>adj.</i></div><div class="t">xorijiy</div></div>
+<div class="e" data-s="3" data-p="n" data-l="f"><div class="w"><b>framework</b> <i>n.</i></div><div class="t">asos</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="f"><div class="w"><b>free</b> <i>adj.</i></div><div class="t">bepul; erkin</div></div>
+<div class="e" data-s="3" data-p="n v" data-l="g"><div class="w"><b>gain</b> <i>n., v.</i></div><div class="t">foyda; orttirmoq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="g"><div class="w"><b>gender</b> <i>n.</i></div><div class="t">gender; jins</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="g"><div class="w"><b>given</b> <i>adj.</i></div><div class="t">berilgan</div></div>
+<div class="e" data-s="3" data-p="n" data-l="g"><div class="w"><b>growth</b> <i>n.</i></div><div class="t">oʻsish</div></div>
+<div class="e" data-s="3" data-p="v" data-l="h"><div class="w"><b>happen</b> <i>v.</i></div><div class="t">sodir boʻlmoq</div></div>
+<div class="e" data-s="3" data-p="adv" data-l="h"><div class="w"><b>here</b> <i>adv.</i></div><div class="t">bu yerda</div></div>
+<div class="e" data-s="3" data-p="adv" data-l="h"><div class="w"><b>highly</b> <i>adv.</i></div><div class="t">juda</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="h"><div class="w"><b>huge</b> <i>adj.</i></div><div class="t">ulkan</div></div>
+<div class="e" data-s="3" data-p="n" data-l="i"><div class="w"><b>impact</b> <i>n.</i></div><div class="t">taʼsir; taʼsir qilmoq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="i"><div class="w"><b>instance</b> <i>n.</i></div><div class="t">misol; holat</div></div>
+<div class="e" data-s="3" data-p="n" data-l="i"><div class="w"><b>interest</b> <i>n.</i></div><div class="t">qiziqish; foiz</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="i"><div class="w"><b>interested</b> <i>adj.</i></div><div class="t">qiziqqan</div></div>
+<div class="e" data-s="3" data-p="n" data-l="j"><div class="w"><b>judgement</b> <i>n.</i></div><div class="t">hukm; baho</div></div>
+<div class="e" data-s="3" data-p="adj n" data-l="k"><div class="w"><b>key</b> <i>adj., n.</i></div><div class="t">asosiy; kalit</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="l"><div class="w"><b>large</b> <i>adj.</i></div><div class="t">katta</div></div>
+<div class="e" data-s="3" data-p="adj adv" data-l="l"><div class="w"><b>later</b> <i>adj., adv.</i></div><div class="t">keyingi; keyinroq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="l"><div class="w"><b>line</b> <i>n.</i></div><div class="t">chiziq; qator</div></div>
+<div class="e" data-s="3" data-p="n v" data-l="l"><div class="w"><b>list</b> <i>n., v.</i></div><div class="t">roʻyxat, roʻyxatga kiritmoq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="l"><div class="w"><b>literature</b> <i>n.</i></div><div class="t">ilmiy adabiyot; adabiyot</div></div>
+<div class="e" data-s="3" data-p="n" data-l="l"><div class="w"><b>loss</b> <i>n.</i></div><div class="t">yoʻqotish</div></div>
+<div class="e" data-s="3" data-p="n" data-l="m"><div class="w"><b>mechanism</b> <i>n.</i></div><div class="t">mexanizm</div></div>
+<div class="e" data-s="3" data-p="n" data-l="m"><div class="w"><b>module</b> <i>n.</i></div><div class="t">modul</div></div>
+<div class="e" data-s="3" data-p="v" data-l="m"><div class="w"><b>move</b> <i>v.</i></div><div class="t">harakatlanmoq; koʻchmoq</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="n"><div class="w"><b>national</b> <i>adj.</i></div><div class="t">milliy</div></div>
+<div class="e" data-s="3" data-p="adj n" data-l="n"><div class="w"><b>negative</b> <i>adj., n.</i></div><div class="t">salbiy; manfiy</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="n"><div class="w"><b>normal</b> <i>adj.</i></div><div class="t">normal; odatiy</div></div>
+<div class="e" data-s="3" data-p="n" data-l="n"><div class="w"><b>number</b> <i>n.</i></div><div class="t">son</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="o"><div class="w"><b>obvious</b> <i>adj.</i></div><div class="t">ravshan</div></div>
+<div class="e" data-s="3" data-p="adv" data-l="o"><div class="w"><b>obviously</b> <i>adv.</i></div><div class="t">shubhasiz</div></div>
+<div class="e" data-s="3" data-p="n" data-l="p"><div class="w"><b>part</b> <i>n.</i></div><div class="t">qism</div></div>
+<div class="e" data-s="3" data-p="n" data-l="p"><div class="w"><b>perspective</b> <i>n.</i></div><div class="t">nuqtayi nazar</div></div>
+<div class="e" data-s="3" data-p="n v" data-l="p"><div class="w"><b>point</b> <i>n., v.</i></div><div class="t">nuqta; ishora qilmoq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="p"><div class="w"><b>position</b> <i>n.</i></div><div class="t">joylashuv; lavozim</div></div>
+<div class="e" data-s="3" data-p="adj n" data-l="p"><div class="w"><b>positive</b> <i>adj., n.</i></div><div class="t">ijobiy; musbat</div></div>
+<div class="e" data-s="3" data-p="v" data-l="p"><div class="w"><b>publish</b> <i>v.</i></div><div class="t">nashr etmoq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="p"><div class="w"><b>purpose</b> <i>n.</i></div><div class="t">maqsad</div></div>
+<div class="e" data-s="3" data-p="n" data-l="r"><div class="w"><b>ratio</b> <i>n.</i></div><div class="t">nisbat</div></div>
+<div class="e" data-s="3" data-p="n" data-l="r"><div class="w"><b>reaction</b> <i>n.</i></div><div class="t">reaksiya</div></div>
+<div class="e" data-s="3" data-p="v" data-l="r"><div class="w"><b>read</b> <i>v.</i></div><div class="t">oʻqimoq</div></div>
+<div class="e" data-s="3" data-p="v" data-l="r"><div class="w"><b>reflect</b> <i>v.</i></div><div class="t">aks ettirmoq</div></div>
+<div class="e" data-s="3" data-p="v" data-l="r"><div class="w"><b>reject</b> <i>v.</i></div><div class="t">rad etmoq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="r"><div class="w"><b>resource</b> <i>n.</i></div><div class="t">resurs</div></div>
+<div class="e" data-s="3" data-p="n" data-l="r"><div class="w"><b>risk</b> <i>n.</i></div><div class="t">xavf</div></div>
+<div class="e" data-s="3" data-p="adj pron" data-l="s"><div class="w"><b>same</b> <i>adj., pron.</i></div><div class="t">bir xil</div></div>
+<div class="e" data-s="3" data-p="n" data-l="s"><div class="w"><b>scale</b> <i>n.</i></div><div class="t">miqyos; shkala</div></div>
+<div class="e" data-s="3" data-p="n" data-l="s"><div class="w"><b>sequence</b> <i>n.</i></div><div class="t">ketma-ketlik</div></div>
+<div class="e" data-s="3" data-p="v" data-l="s"><div class="w"><b>show</b> <i>v.</i></div><div class="t">koʻrsatmoq</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="s"><div class="w"><b>significant</b> <i>adj.</i></div><div class="t">sezilarli; muhim</div></div>
+<div class="e" data-s="3" data-p="adv" data-l="s"><div class="w"><b>slightly</b> <i>adv.</i></div><div class="t">ozgina</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="s"><div class="w"><b>small</b> <i>adj.</i></div><div class="t">kichik</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="s"><div class="w"><b>so-called</b> <i>adj.</i></div><div class="t">deb ataluvchi</div></div>
+<div class="e" data-s="3" data-p="adj n" data-l="s"><div class="w"><b>standard</b> <i>adj., n.</i></div><div class="t">standart; meʼyor</div></div>
+<div class="e" data-s="3" data-p="v" data-l="s"><div class="w"><b>suppose</b> <i>v.</i></div><div class="t">faraz qilmoq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="s"><div class="w"><b>survival</b> <i>n.</i></div><div class="t">omon qolish</div></div>
+<div class="e" data-s="3" data-p="n v" data-l="t"><div class="w"><b>target</b> <i>n., v.</i></div><div class="t">nishon; nishonga olmoq</div></div>
+<div class="e" data-s="3" data-p="v" data-l="t"><div class="w"><b>teach</b> <i>v.</i></div><div class="t">oʻrgatmoq</div></div>
+<div class="e" data-s="3" data-p="n" data-l="t"><div class="w"><b>technique</b> <i>n.</i></div><div class="t">usul</div></div>
+<div class="e" data-s="3" data-p="n" data-l="t"><div class="w"><b>textbook</b> <i>n.</i></div><div class="t">darslik</div></div>
+<div class="e" data-s="3" data-p="adv" data-l="t"><div class="w"><b>together</b> <i>adv.</i></div><div class="t">birga</div></div>
+<div class="e" data-s="3" data-p="adj" data-l="t"><div class="w"><b>true</b> <i>adj.</i></div><div class="t">rost; haqiqiy</div></div>
+<div class="e" data-s="3" data-p="n" data-l="u"><div class="w"><b>university</b> <i>n.</i></div><div class="t">universitet</div></div>
+<div class="e" data-s="3" data-p="n" data-l="v"><div class="w"><b>variation</b> <i>n.</i></div><div class="t">oʻzgarish</div></div>
+<div class="e" data-s="3" data-p="n" data-l="v"><div class="w"><b>variety</b> <i>n.</i></div><div class="t">xilma-xillik; tur</div></div>
+<div class="e" data-s="3" data-p="adv" data-l="v"><div class="w"><b>very</b> <i>adv.</i></div><div class="t">juda</div></div>
+<div class="e" data-s="3" data-p="n" data-l="w"><div class="w"><b>way</b> <i>n.</i></div><div class="t">yoʻl; usul</div></div>
+<div class="e" data-s="3" data-p="conj" data-l="w"><div class="w"><b>whereas</b> <i>conj.</i></div><div class="t">holbuki</div></div>
+</div></section>
+<section class="level" id="sublist-4" data-s="4"><header class="lh"><h2>Sublist 4</h2><span class="cnt">100 ta</span></header><div class="cols">
+<div class="e" data-s="4" data-p="n" data-l="a"><div class="w"><b>ability</b> <i>n.</i></div><div class="t">qobiliyat, layoqat</div></div>
+<div class="e" data-s="4" data-p="adv" data-l="a"><div class="w"><b>again</b> <i>adv.</i></div><div class="t">yana, qaytadan</div></div>
+<div class="e" data-s="4" data-p="conj" data-l="a"><div class="w"><b>although</b> <i>conj.</i></div><div class="t">garchi, -sa ham</div></div>
+<div class="e" data-s="4" data-p="v" data-l="a"><div class="w"><b>apply</b> <i>v.</i></div><div class="t">qoʻllamoq, tatbiq etmoq, murojaat qilmoq</div></div>
+<div class="e" data-s="4" data-p="n" data-l="a"><div class="w"><b>area</b> <i>n.</i></div><div class="t">soha, hudud, maydon</div></div>
+<div class="e" data-s="4" data-p="conj" data-l="b"><div class="w"><b>because</b> <i>conj.</i></div><div class="t">chunki</div></div>
+<div class="e" data-s="4" data-p="adv" data-l="b"><div class="w"><b>briefly</b> <i>adv.</i></div><div class="t">qisqacha, qisqa qilib</div></div>
+<div class="e" data-s="4" data-p="n" data-l="c"><div class="w"><b>care</b> <i>n.</i></div><div class="t">gʻamxoʻrlik, parvarish, eʼtibor</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="c"><div class="w"><b>central</b> <i>adj.</i></div><div class="t">markaziy, asosiy</div></div>
+<div class="e" data-s="4" data-p="n" data-l="c"><div class="w"><b>choice</b> <i>n.</i></div><div class="t">tanlov, variant</div></div>
+<div class="e" data-s="4" data-p="v" data-l="c"><div class="w"><b>choose</b> <i>v.</i></div><div class="t">tanlamoq</div></div>
+<div class="e" data-s="4" data-p="n" data-l="c"><div class="w"><b>communication</b> <i>n.</i></div><div class="t">aloqa, muloqot, axborot almashinuvi</div></div>
+<div class="e" data-s="4" data-p="n" data-l="c"><div class="w"><b>conclusion</b> <i>n.</i></div><div class="t">xulosa, yakun</div></div>
+<div class="e" data-s="4" data-p="v" data-l="c"><div class="w"><b>construct</b> <i>v.</i></div><div class="t">qurmoq, tuzmoq</div></div>
+<div class="e" data-s="4" data-p="v" data-l="c"><div class="w"><b>contain</b> <i>v.</i></div><div class="t">oʻz ichiga olmoq, tarkibida boʻlmoq</div></div>
+<div class="e" data-s="4" data-p="n v" data-l="c"><div class="w"><b>contrast</b> <i>n., v.</i></div><div class="t">farq, qarama-qarshilik, solishtirmoq</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="c"><div class="w"><b>critical</b> <i>adj.</i></div><div class="t">tanqidiy, hal qiluvchi, jiddiy</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="c"><div class="w"><b>crucial</b> <i>adj.</i></div><div class="t">hal qiluvchi, juda muhim</div></div>
+<div class="e" data-s="4" data-p="n" data-l="d"><div class="w"><b>decision</b> <i>n.</i></div><div class="t">qaror</div></div>
+<div class="e" data-s="4" data-p="v" data-l="d"><div class="w"><b>depend</b> <i>v.</i></div><div class="t">bogʻliq boʻlmoq, tayanmoq</div></div>
+<div class="e" data-s="4" data-p="v" data-l="d"><div class="w"><b>determine</b> <i>v.</i></div><div class="t">aniqlamoq, belgilamoq, hal qilmoq</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="d"><div class="w"><b>difficult</b> <i>adj.</i></div><div class="t">qiyin, murakkab, mushkul</div></div>
+<div class="e" data-s="4" data-p="adj v" data-l="d"><div class="w"><b>direct</b> <i>adj., v.</i></div><div class="t">toʻgʻridan-toʻgʻri, yoʻnaltirmoq, boshqarmoq</div></div>
+<div class="e" data-s="4" data-p="v" data-l="d"><div class="w"><b>distinguish</b> <i>v.</i></div><div class="t">farqlamoq, ajratmoq</div></div>
+<div class="e" data-s="4" data-p="v" data-l="d"><div class="w"><b>draw</b> <i>v.</i></div><div class="t">chizmoq, tortmoq, xulosa chiqarmoq</div></div>
+<div class="e" data-s="4" data-p="n" data-l="d"><div class="w"><b>duty</b> <i>n.</i></div><div class="t">burch, vazifa, majburiyat</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="e"><div class="w"><b>early</b> <i>adj.</i></div><div class="t">erta, dastlabki, boshlangʻich</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="e"><div class="w"><b>effective</b> <i>adj.</i></div><div class="t">samarali, taʼsirchan, kuchga kirgan</div></div>
+<div class="e" data-s="4" data-p="adv" data-l="e"><div class="w"><b>effectively</b> <i>adv.</i></div><div class="t">samarali, aslida, amalda</div></div>
+<div class="e" data-s="4" data-p="n" data-l="e"><div class="w"><b>event</b> <i>n.</i></div><div class="t">voqea, hodisa, tadbir</div></div>
+<div class="e" data-s="4" data-p="n" data-l="e"><div class="w"><b>existence</b> <i>n.</i></div><div class="t">mavjudlik, borlik, hayot</div></div>
+<div class="e" data-s="4" data-p="n v" data-l="e"><div class="w"><b>experience</b> <i>n., v.</i></div><div class="t">tajriba, boshdan kechirmoq</div></div>
+<div class="e" data-s="4" data-p="adj n" data-l="e"><div class="w"><b>expert</b> <i>n., adj.</i></div><div class="t">mutaxassis, ekspert, tajribali</div></div>
+<div class="e" data-s="4" data-p="n" data-l="e"><div class="w"><b>expression</b> <i>n.</i></div><div class="t">ifoda, ifodalash, iboralar</div></div>
+<div class="e" data-s="4" data-p="adj n" data-l="e"><div class="w"><b>extreme</b> <i>adj., n.</i></div><div class="t">haddan tashqari, ekstremal, chekka holat</div></div>
+<div class="e" data-s="4" data-p="adv" data-l="e"><div class="w"><b>extremely</b> <i>adv.</i></div><div class="t">nihoyatda, haddan tashqari</div></div>
+<div class="e" data-s="4" data-p="adv" data-l="f"><div class="w"><b>fairly</b> <i>adv.</i></div><div class="t">ancha, birmuncha, adolatli ravishda</div></div>
+<div class="e" data-s="4" data-p="adv" data-l="f"><div class="w"><b>finally</b> <i>adv.</i></div><div class="t">nihoyat, oxir-oqibat, yakunida</div></div>
+<div class="e" data-s="4" data-p="adj prep" data-l="f"><div class="w"><b>following</b> <i>adj., prep.</i></div><div class="t">quyidagi, keyingi, -dan keyin</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="f"><div class="w"><b>formal</b> <i>adj.</i></div><div class="t">rasmiy, formal</div></div>
+<div class="e" data-s="4" data-p="adv" data-l="g"><div class="w"><b>generally</b> <i>adv.</i></div><div class="t">odatda, umuman, keng maʼnoda</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="g"><div class="w"><b>global</b> <i>adj.</i></div><div class="t">global, jahon miqyosidagi, umumjahon</div></div>
+<div class="e" data-s="4" data-p="n v" data-l="g"><div class="w"><b>guess</b> <i>v., n.</i></div><div class="t">taxmin qilmoq, topmoq, taxmin</div></div>
+<div class="e" data-s="4" data-p="adv" data-l="h"><div class="w"><b>hence</b> <i>adv.</i></div><div class="t">shu sababli, demak, bundan kelib chiqib</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="h"><div class="w"><b>high</b> <i>adj.</i></div><div class="t">yuqori, baland</div></div>
+<div class="e" data-s="4" data-p="adv" data-l="h"><div class="w"><b>however</b> <i>adv.</i></div><div class="t">biroq, shunga qaramay, lekin</div></div>
+<div class="e" data-s="4" data-p="n" data-l="i"><div class="w"><b>importance</b> <i>n.</i></div><div class="t">ahamiyat, muhimlik</div></div>
+<div class="e" data-s="4" data-p="n v" data-l="i"><div class="w"><b>increase</b> <i>n., v.</i></div><div class="t">oʻsish, koʻpaytirish, oshmoq, koʻpaytirmoq</div></div>
+<div class="e" data-s="4" data-p="n" data-l="i"><div class="w"><b>input</b> <i>n.</i></div><div class="t">kiritilgan maʼlumot, hissa, kirish</div></div>
+<div class="e" data-s="4" data-p="v" data-l="i"><div class="w"><b>introduce</b> <i>v.</i></div><div class="t">tanishtirmoq, joriy etmoq, kiritmoq</div></div>
+<div class="e" data-s="4" data-p="n" data-l="i"><div class="w"><b>introduction</b> <i>n.</i></div><div class="t">kirish, tanishtirish, joriy etish</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="l"><div class="w"><b>low</b> <i>adj.</i></div><div class="t">past, kam</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="l"><div class="w"><b>lower</b> <i>adj.</i></div><div class="t">pastroq, quyi</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="m"><div class="w"><b>main</b> <i>adj.</i></div><div class="t">asosiy, bosh</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="m"><div class="w"><b>major</b> <i>adj.</i></div><div class="t">asosiy, yirik, muhim</div></div>
+<div class="e" data-s="4" data-p="v" data-l="m"><div class="w"><b>mention</b> <i>v.</i></div><div class="t">tilga olmoq, eslatib oʻtmoq</div></div>
+<div class="e" data-s="4" data-p="modal v" data-l="m"><div class="w"><b>might</b> <i>modal v.</i></div><div class="t">mumkin, balki, boʻlishi mumkin</div></div>
+<div class="e" data-s="4" data-p="adv" data-l="n"><div class="w"><b>necessarily</b> <i>adv.</i></div><div class="t">albatta, majburan, shart tarzda</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="n"><div class="w"><b>new</b> <i>adj.</i></div><div class="t">yangi, yangicha</div></div>
+<div class="e" data-s="4" data-p="n v" data-l="n"><div class="w"><b>note</b> <i>n., v.</i></div><div class="t">qayd, yozuv, qayd etmoq, eʼtibor bermoq</div></div>
+<div class="e" data-s="4" data-p="adj n" data-l="o"><div class="w"><b>objective</b> <i>n., adj.</i></div><div class="t">maqsad, xolis, obyektiv</div></div>
+<div class="e" data-s="4" data-p="n" data-l="o"><div class="w"><b>operation</b> <i>n.</i></div><div class="t">operatsiya, faoliyat, ishlash</div></div>
+<div class="e" data-s="4" data-p="n v" data-l="o"><div class="w"><b>order</b> <i>n., v.</i></div><div class="t">tartib, buyruq, buyurtma bermoq</div></div>
+<div class="e" data-s="4" data-p="adj n" data-l="p"><div class="w"><b>per cent</b> <i>n., adj.</i></div><div class="t">foiz, foizga oid</div></div>
+<div class="e" data-s="4" data-p="n" data-l="p"><div class="w"><b>phenomenon</b> <i>n.</i></div><div class="t">hodisa, fenomen</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="p"><div class="w"><b>physical</b> <i>adj.</i></div><div class="t">jismoniy, fizik, moddiy</div></div>
+<div class="e" data-s="4" data-p="n" data-l="p"><div class="w"><b>picture</b> <i>n.</i></div><div class="t">rasm, surat, tasvir</div></div>
+<div class="e" data-s="4" data-p="n" data-l="p"><div class="w"><b>possibility</b> <i>n.</i></div><div class="t">imkoniyat, ehtimol</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="p"><div class="w"><b>powerful</b> <i>adj.</i></div><div class="t">kuchli, qudratli, taʼsirchan</div></div>
+<div class="e" data-s="4" data-p="adj n" data-l="p"><div class="w"><b>practical</b> <i>adj., n.</i></div><div class="t">amaliy, foydali, real</div></div>
+<div class="e" data-s="4" data-p="v" data-l="p"><div class="w"><b>predict</b> <i>v.</i></div><div class="t">bashorat qilmoq, oldindan aytmoq</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="p"><div class="w"><b>previous</b> <i>adj.</i></div><div class="t">oldingi, avvalgi</div></div>
+<div class="e" data-s="4" data-p="n" data-l="p"><div class="w"><b>procedure</b> <i>n.</i></div><div class="t">tartib, jarayon, usul</div></div>
+<div class="e" data-s="4" data-p="adj n" data-l="p"><div class="w"><b>professional</b> <i>adj., n.</i></div><div class="t">professional, kasbiy, mutaxassis</div></div>
+<div class="e" data-s="4" data-p="n" data-l="q"><div class="w"><b>quantity</b> <i>n.</i></div><div class="t">miqdor, son, hajm</div></div>
+<div class="e" data-s="4" data-p="adv" data-l="q"><div class="w"><b>quickly</b> <i>adv.</i></div><div class="t">tez, tezda</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="r"><div class="w"><b>rational</b> <i>adj.</i></div><div class="t">oqilona, aqlli, mantiqli</div></div>
+<div class="e" data-s="4" data-p="v" data-l="r"><div class="w"><b>reduce</b> <i>v.</i></div><div class="t">kamaytirmoq, qisqartirmoq</div></div>
+<div class="e" data-s="4" data-p="n" data-l="r"><div class="w"><b>rule</b> <i>n.</i></div><div class="t">qoida, tartib, hukmronlik qilmoq</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="s"><div class="w"><b>scientific</b> <i>adj.</i></div><div class="t">ilmiy</div></div>
+<div class="e" data-s="4" data-p="n" data-l="s"><div class="w"><b>session</b> <i>n.</i></div><div class="t">seans, mashgʻulot, yigʻilish</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="s"><div class="w"><b>similar</b> <i>adj.</i></div><div class="t">oʻxshash, shunga yaqin</div></div>
+<div class="e" data-s="4" data-p="n" data-l="s"><div class="w"><b>skill</b> <i>n.</i></div><div class="t">koʻnikma, mahorat, malaka</div></div>
+<div class="e" data-s="4" data-p="adv" data-l="s"><div class="w"><b>sometimes</b> <i>adv.</i></div><div class="t">baʼzan, baʼzida</div></div>
+<div class="e" data-s="4" data-p="n" data-l="s"><div class="w"><b>story</b> <i>n.</i></div><div class="t">hikoya, voqea, qissa</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="s"><div class="w"><b>straightforward</b> <i>adj.</i></div><div class="t">oddiy, ochiq-oydin, toʻgʻri</div></div>
+<div class="e" data-s="4" data-p="n v" data-l="s"><div class="w"><b>stress</b> <i>v., n.</i></div><div class="t">stress, taranglik, urgʻu, taʼkidlamoq</div></div>
+<div class="e" data-s="4" data-p="adj n" data-l="s"><div class="w"><b>subject</b> <i>n., adj.</i></div><div class="t">fan, mavzu, bogʻliq</div></div>
+<div class="e" data-s="4" data-p="det pron" data-l="s"><div class="w"><b>such</b> <i>det./pron.</i></div><div class="t">shunday, shunga oʻxshash</div></div>
+<div class="e" data-s="4" data-p="v" data-l="s"><div class="w"><b>suggest</b> <i>v.</i></div><div class="t">taklif qilmoq, ishora qilmoq, koʻrsatmoq</div></div>
+<div class="e" data-s="4" data-p="n v" data-l="s"><div class="w"><b>supply</b> <i>n., v.</i></div><div class="t">taʼminot, zaxira, taʼminlamoq</div></div>
+<div class="e" data-s="4" data-p="n" data-l="t"><div class="w"><b>task</b> <i>n.</i></div><div class="t">vazifa, topshiriq</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="t"><div class="w"><b>technical</b> <i>adj.</i></div><div class="t">texnik, maxsus</div></div>
+<div class="e" data-s="4" data-p="n" data-l="t"><div class="w"><b>thing</b> <i>n.</i></div><div class="t">narsa, holat, ish</div></div>
+<div class="e" data-s="4" data-p="n" data-l="t"><div class="w"><b>title</b> <i>n.</i></div><div class="t">sarlavha, nom, unvon</div></div>
+<div class="e" data-s="4" data-p="adj" data-l="u"><div class="w"><b>underlying</b> <i>adj.</i></div><div class="t">asosiy, yashirin, tub</div></div>
+<div class="e" data-s="4" data-p="n" data-l="u"><div class="w"><b>understanding</b> <i>n.</i></div><div class="t">tushunish, tushuncha, kelishuv</div></div>
+<div class="e" data-s="4" data-p="n" data-l="u"><div class="w"><b>unit</b> <i>n.</i></div><div class="t">birlik, boʻlim, qism</div></div>
+<div class="e" data-s="4" data-p="n" data-l="v"><div class="w"><b>version</b> <i>n.</i></div><div class="t">versiya, variant, talqin</div></div>
+<div class="e" data-s="4" data-p="n v" data-l="v"><div class="w"><b>view</b> <i>n., v.</i></div><div class="t">qarash, nuqtayi nazar, koʻrmoq, koʻrib chiqmoq</div></div>
+</div></section>
+<section class="level" id="sublist-5" data-s="5"><header class="lh"><h2>Sublist 5</h2><span class="cnt">100 ta</span></header><div class="cols">
+<div class="e" data-s="5" data-p="adj" data-l="a"><div class="w"><b>absolute</b> <i>adj.</i></div><div class="t">mutlaq, toʻliq, shubhasiz</div></div>
+<div class="e" data-s="5" data-p="n" data-l="a"><div class="w"><b>access</b> <i>n.</i></div><div class="t">kirish, foydalanish imkoniyati</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="a"><div class="w"><b>active</b> <i>adj.</i></div><div class="t">faol, harakatchan</div></div>
+<div class="e" data-s="5" data-p="n" data-l="a"><div class="w"><b>activity</b> <i>n.</i></div><div class="t">faoliyat, mashgʻulot, harakat</div></div>
+<div class="e" data-s="5" data-p="n" data-l="a"><div class="w"><b>advantage</b> <i>n.</i></div><div class="t">afzallik, ustunlik, foyda</div></div>
+<div class="e" data-s="5" data-p="v" data-l="a"><div class="w"><b>appear</b> <i>v.</i></div><div class="t">paydo boʻlmoq, koʻrinmoq, tuyulmoq</div></div>
+<div class="e" data-s="5" data-p="adj n" data-l="a"><div class="w"><b>average</b> <i>n., adj.</i></div><div class="t">oʻrtacha, oʻrtacha qiymat, oʻrtachasini hisoblamoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="b"><div class="w"><b>background</b> <i>n.</i></div><div class="t">fon, kelib chiqish, oldingi holat</div></div>
+<div class="e" data-s="5" data-p="n" data-l="b"><div class="w"><b>basis</b> <i>n.</i></div><div class="t">asos, poydevor</div></div>
+<div class="e" data-s="5" data-p="modal v" data-l="c"><div class="w"><b>can</b> <i>modal v.</i></div><div class="t">qila olmoq, mumkin</div></div>
+<div class="e" data-s="5" data-p="n" data-l="c"><div class="w"><b>capacity</b> <i>n.</i></div><div class="t">sigʻim, qobiliyat, imkoniyat, salohiyat</div></div>
+<div class="e" data-s="5" data-p="n" data-l="c"><div class="w"><b>category</b> <i>n.</i></div><div class="t">kategoriya, turkum, toifa</div></div>
+<div class="e" data-s="5" data-p="n" data-l="c"><div class="w"><b>chain</b> <i>n.</i></div><div class="t">zanjir, ketma-ketlik</div></div>
+<div class="e" data-s="5" data-p="n v" data-l="c"><div class="w"><b>claim</b> <i>n., v.</i></div><div class="t">daʼvo, taʼkid, daʼvo qilmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="c"><div class="w"><b>community</b> <i>n.</i></div><div class="t">jamoa, jamiyat, hamjamiyat</div></div>
+<div class="e" data-s="5" data-p="adj n" data-l="c"><div class="w"><b>contemporary</b> <i>adj., n.</i></div><div class="t">zamonaviy, hozirgi, zamondosh</div></div>
+<div class="e" data-s="5" data-p="v" data-l="c"><div class="w"><b>correspond</b> <i>v.</i></div><div class="t">mos kelmoq, muvofiq boʻlmoq, yozishmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="c"><div class="w"><b>cycle</b> <i>n.</i></div><div class="t">sikl, davr, aylanma</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="d"><div class="w"><b>developed</b> <i>adj.</i></div><div class="t">rivojlangan, ishlab chiqilgan</div></div>
+<div class="e" data-s="5" data-p="n" data-l="d"><div class="w"><b>dimension</b> <i>n.</i></div><div class="t">oʻlcham, jihat, koʻlam</div></div>
+<div class="e" data-s="5" data-p="v" data-l="d"><div class="w"><b>discuss</b> <i>v.</i></div><div class="t">muhokama qilmoq, bahs yuritmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="d"><div class="w"><b>discussion</b> <i>n.</i></div><div class="t">muhokama, munozara</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="d"><div class="w"><b>distinct</b> <i>adj.</i></div><div class="t">alohida, aniq, farqli</div></div>
+<div class="e" data-s="5" data-p="v" data-l="e"><div class="w"><b>emerge</b> <i>v.</i></div><div class="t">paydo boʻlmoq, namoyon boʻlmoq, yuzaga chiqmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="e"><div class="w"><b>emphasis</b> <i>n.</i></div><div class="t">urgʻu, taʼkid, ahamiyat berish</div></div>
+<div class="e" data-s="5" data-p="v" data-l="e"><div class="w"><b>emphasize</b> <i>v.</i></div><div class="t">urgʻu bermoq, taʼkidlamoq</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="e"><div class="w"><b>environmental</b> <i>adj.</i></div><div class="t">ekologik, atrof-muhitga oid</div></div>
+<div class="e" data-s="5" data-p="adj n" data-l="e"><div class="w"><b>equivalent</b> <i>adj., n.</i></div><div class="t">ekvivalent, teng qiymatli, muqobil</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="e"><div class="w"><b>experimental</b> <i>adj.</i></div><div class="t">eksperimental, tajribaviy</div></div>
+<div class="e" data-s="5" data-p="n" data-l="e"><div class="w"><b>extent</b> <i>n.</i></div><div class="t">daraja, koʻlam, miqyos</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="e"><div class="w"><b>external</b> <i>adj.</i></div><div class="t">tashqi</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="f"><div class="w"><b>familiar</b> <i>adj.</i></div><div class="t">tanish, oddiy, odatiy</div></div>
+<div class="e" data-s="5" data-p="n" data-l="f"><div class="w"><b>feature</b> <i>n.</i></div><div class="t">xususiyat, jihat, oʻziga xos belgi</div></div>
+<div class="e" data-s="5" data-p="adj n" data-l="f"><div class="w"><b>female</b> <i>adj., n.</i></div><div class="t">ayol, ayol jinsidagi, urgʻochi</div></div>
+<div class="e" data-s="5" data-p="n" data-l="g"><div class="w"><b>generation</b> <i>n.</i></div><div class="t">avlod, hosil qilish, yaratish</div></div>
+<div class="e" data-s="5" data-p="v" data-l="i"><div class="w"><b>illustrate</b> <i>v.</i></div><div class="t">tasvirlamoq, misol bilan koʻrsatmoq, tushuntirmoq</div></div>
+<div class="e" data-s="5" data-p="v" data-l="i"><div class="w"><b>interact</b> <i>v.</i></div><div class="t">oʻzaro taʼsirlashmoq, muloqotda boʻlmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="i"><div class="w"><b>interaction</b> <i>n.</i></div><div class="t">oʻzaro taʼsir, muloqot</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="i"><div class="w"><b>intermediate</b> <i>adj.</i></div><div class="t">oraliq, oʻrta darajadagi</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="i"><div class="w"><b>internal</b> <i>adj.</i></div><div class="t">ichki</div></div>
+<div class="e" data-s="5" data-p="n" data-l="i"><div class="w"><b>interpretation</b> <i>n.</i></div><div class="t">talqin, izoh, sharh</div></div>
+<div class="e" data-s="5" data-p="v" data-l="i"><div class="w"><b>invent</b> <i>v.</i></div><div class="t">ixtiro qilmoq, oʻylab topmoq</div></div>
+<div class="e" data-s="5" data-p="v" data-l="i"><div class="w"><b>involve</b> <i>v.</i></div><div class="t">jalb qilmoq, oʻz ichiga olmoq, qamrab olmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="j"><div class="w"><b>journal</b> <i>n.</i></div><div class="t">jurnal, ilmiy jurnal, kundalik</div></div>
+<div class="e" data-s="5" data-p="adv" data-l="l"><div class="w"><b>largely</b> <i>adv.</i></div><div class="t">asosan, katta qismi</div></div>
+<div class="e" data-s="5" data-p="v" data-l="l"><div class="w"><b>lead</b> <i>v.</i></div><div class="t">boshlab bormoq, yetaklamoq, olib kelmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="l"><div class="w"><b>lecturer</b> <i>n.</i></div><div class="t">maʼruzachi, oʻqituvchi</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="l"><div class="w"><b>likely</b> <i>adj.</i></div><div class="t">ehtimoliy, ehtimoli yuqori, mumkin</div></div>
+<div class="e" data-s="5" data-p="n v" data-l="l"><div class="w"><b>limit</b> <i>n., v.</i></div><div class="t">chegara, cheklamoq, limit</div></div>
+<div class="e" data-s="5" data-p="v" data-l="l"><div class="w"><b>look</b> <i>v.</i></div><div class="t">qaramoq, koʻrinmoq</div></div>
+<div class="e" data-s="5" data-p="adj n" data-l="m"><div class="w"><b>male</b> <i>adj., n.</i></div><div class="t">erkak, erkak jinsidagi</div></div>
+<div class="e" data-s="5" data-p="adj n" data-l="m"><div class="w"><b>maximum</b> <i>adj., n.</i></div><div class="t">maksimal, eng koʻp, maksimum</div></div>
+<div class="e" data-s="5" data-p="n" data-l="m"><div class="w"><b>memory</b> <i>n.</i></div><div class="t">xotira, esda saqlash</div></div>
+<div class="e" data-s="5" data-p="n" data-l="m"><div class="w"><b>middle</b> <i>n.</i></div><div class="t">oʻrta, markaz</div></div>
+<div class="e" data-s="5" data-p="v" data-l="n"><div class="w"><b>need</b> <i>v.</i></div><div class="t">kerak boʻlmoq, muhtoj boʻlmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="o"><div class="w"><b>observation</b> <i>n.</i></div><div class="t">kuzatish, kuzatuv</div></div>
+<div class="e" data-s="5" data-p="v" data-l="o"><div class="w"><b>operate</b> <i>v.</i></div><div class="t">ishlamoq, ishlatmoq, faoliyat yuritmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="o"><div class="w"><b>origin</b> <i>n.</i></div><div class="t">kelib chiqish, manba, asl</div></div>
+<div class="e" data-s="5" data-p="n" data-l="o"><div class="w"><b>outcome</b> <i>n.</i></div><div class="t">natija, oqibat</div></div>
+<div class="e" data-s="5" data-p="n" data-l="p"><div class="w"><b>parallel</b> <i>n.</i></div><div class="t">parallel, oʻxshashlik, qiyos</div></div>
+<div class="e" data-s="5" data-p="n" data-l="p"><div class="w"><b>pattern</b> <i>n.</i></div><div class="t">namuna, qonuniyat, naqsh</div></div>
+<div class="e" data-s="5" data-p="v" data-l="p"><div class="w"><b>perceive</b> <i>v.</i></div><div class="t">idrok etmoq, sezmoq, qabul qilmoq</div></div>
+<div class="e" data-s="5" data-p="adv" data-l="p"><div class="w"><b>perfectly</b> <i>adv.</i></div><div class="t">mukammal, aynan, butunlay</div></div>
+<div class="e" data-s="5" data-p="adj n" data-l="p"><div class="w"><b>potential</b> <i>adj., n.</i></div><div class="t">potensial, mumkin boʻlgan, salohiyat</div></div>
+<div class="e" data-s="5" data-p="adv" data-l="p"><div class="w"><b>potentially</b> <i>adv.</i></div><div class="t">ehtimol, potensial jihatdan</div></div>
+<div class="e" data-s="5" data-p="n" data-l="p"><div class="w"><b>presence</b> <i>n.</i></div><div class="t">mavjudlik, ishtirok, borligi</div></div>
+<div class="e" data-s="5" data-p="v" data-l="p"><div class="w"><b>prevent</b> <i>v.</i></div><div class="t">oldini olmoq, toʻsqinlik qilmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="p"><div class="w"><b>proportion</b> <i>n.</i></div><div class="t">nisbat, ulush, mutanosiblik</div></div>
+<div class="e" data-s="5" data-p="n" data-l="q"><div class="w"><b>quality</b> <i>n.</i></div><div class="t">sifat, xususiyat</div></div>
+<div class="e" data-s="5" data-p="adv" data-l="r"><div class="w"><b>rapidly</b> <i>adv.</i></div><div class="t">tez, tezda, shiddat bilan</div></div>
+<div class="e" data-s="5" data-p="v" data-l="r"><div class="w"><b>react</b> <i>v.</i></div><div class="t">munosabat bildirmoq, reaksiyaga kirishmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="r"><div class="w"><b>reality</b> <i>n.</i></div><div class="t">haqiqat, voqelik, borliq</div></div>
+<div class="e" data-s="5" data-p="v" data-l="r"><div class="w"><b>refer</b> <i>v.</i></div><div class="t">murojaat qilmoq, ishora qilmoq, havola qilmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="r"><div class="w"><b>reference</b> <i>n.</i></div><div class="t">havola, manba, maʼlumot</div></div>
+<div class="e" data-s="5" data-p="n" data-l="r"><div class="w"><b>reflection</b> <i>n.</i></div><div class="t">aks, mulohaza, fikr yuritish</div></div>
+<div class="e" data-s="5" data-p="v" data-l="r"><div class="w"><b>rely</b> <i>v.</i></div><div class="t">tayanmoq, ishonmoq, bogʻliq boʻlmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="r"><div class="w"><b>representation</b> <i>n.</i></div><div class="t">vakillik, tasvir, ifodalanish</div></div>
+<div class="e" data-s="5" data-p="v" data-l="r"><div class="w"><b>require</b> <i>v.</i></div><div class="t">talab qilmoq, zarur boʻlmoq</div></div>
+<div class="e" data-s="5" data-p="v" data-l="r"><div class="w"><b>respond</b> <i>v.</i></div><div class="t">javob bermoq, munosabat bildirmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="s"><div class="w"><b>sheet</b> <i>n.</i></div><div class="t">varaq, qogʻoz, choyshab</div></div>
+<div class="e" data-s="5" data-p="n v" data-l="s"><div class="w"><b>shift</b> <i>n., v.</i></div><div class="t">oʻzgarish, siljish, siljimoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="s"><div class="w"><b>significance</b> <i>n.</i></div><div class="t">ahamiyat, mohiyat, maʼno</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="s"><div class="w"><b>single</b> <i>adj.</i></div><div class="t">yagona, bitta, yakka</div></div>
+<div class="e" data-s="5" data-p="adv" data-l="s"><div class="w"><b>somehow</b> <i>adv.</i></div><div class="t">qandaydir tarzda, qanday boʻlmasin</div></div>
+<div class="e" data-s="5" data-p="n v" data-l="s"><div class="w"><b>spread</b> <i>n., v.</i></div><div class="t">tarqalish, tarqalmoq, yoymoq</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="s"><div class="w"><b>structural</b> <i>adj.</i></div><div class="t">tuzilmaviy, strukturaviy</div></div>
+<div class="e" data-s="5" data-p="n v" data-l="s"><div class="w"><b>sum</b> <i>n., v.</i></div><div class="t">summa, yigʻindi, jamlamoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="s"><div class="w"><b>summary</b> <i>n.</i></div><div class="t">qisqacha mazmun, xulosa, konspekt</div></div>
+<div class="e" data-s="5" data-p="n" data-l="t"><div class="w"><b>tendency</b> <i>n.</i></div><div class="t">moyillik, tendensiya, mayl</div></div>
+<div class="e" data-s="5" data-p="n" data-l="t"><div class="w"><b>theme</b> <i>n.</i></div><div class="t">mavzu, gʻoya, asosiy fikr</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="t"><div class="w"><b>theoretical</b> <i>adj.</i></div><div class="t">nazariy</div></div>
+<div class="e" data-s="5" data-p="adv prep" data-l="t"><div class="w"><b>throughout</b> <i>prep., adv.</i></div><div class="t">davomida, hamma yerda, boshidan oxirigacha</div></div>
+<div class="e" data-s="5" data-p="adj n" data-l="t"><div class="w"><b>total</b> <i>adj., n.</i></div><div class="t">jami, umumiy, yigʻindi</div></div>
+<div class="e" data-s="5" data-p="n v" data-l="t"><div class="w"><b>transfer</b> <i>n., v.</i></div><div class="t">oʻtkazish, koʻchirish, koʻchirmoq, oʻtkazmoq</div></div>
+<div class="e" data-s="5" data-p="v" data-l="t"><div class="w"><b>try</b> <i>v.</i></div><div class="t">urinmoq, sinab koʻrmoq</div></div>
+<div class="e" data-s="5" data-p="n" data-l="t"><div class="w"><b>tutor</b> <i>n.</i></div><div class="t">repetitor, mentor, oʻqituvchi-murabbiy</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="t"><div class="w"><b>typical</b> <i>adj.</i></div><div class="t">odatiy, tipik, xos</div></div>
+<div class="e" data-s="5" data-p="adv" data-l="t"><div class="w"><b>typically</b> <i>adv.</i></div><div class="t">odatda, tipik tarzda</div></div>
+<div class="e" data-s="5" data-p="adj" data-l="u"><div class="w"><b>used</b> <i>adj.</i></div><div class="t">ishlatilgan, ishlatiladigan, oʻrganib qolgan</div></div>
+<div class="e" data-s="5" data-p="n" data-l="w"><div class="w"><b>welfare</b> <i>n.</i></div><div class="t">farovonlik, ijtimoiy taʼminot</div></div>
+</div></section>
+<section class="level" id="sublist-6" data-s="6"><header class="lh"><h2>Sublist 6</h2><span class="cnt">100 ta</span></header><div class="cols">
+<div class="e" data-s="6" data-p="v" data-l="a"><div class="w"><b>acquire</b> <i>v.</i></div><div class="t">egallamoq, oʻzlashtirmoq, qoʻlga kiritmoq</div></div>
+<div class="e" data-s="6" data-p="v" data-l="a"><div class="w"><b>adapt</b> <i>v.</i></div><div class="t">moslashmoq, moslashtirmoq</div></div>
+<div class="e" data-s="6" data-p="v" data-l="a"><div class="w"><b>add</b> <i>v.</i></div><div class="t">qoʻshmoq, qoʻshib aytmoq</div></div>
+<div class="e" data-s="6" data-p="adj n" data-l="a"><div class="w"><b>adult</b> <i>n., adj.</i></div><div class="t">katta yoshli, voyaga yetgan, yetuk</div></div>
+<div class="e" data-s="6" data-p="v" data-l="a"><div class="w"><b>affect</b> <i>v.</i></div><div class="t">taʼsir qilmoq, taʼsir koʻrsatmoq</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="a"><div class="w"><b>already</b> <i>adv.</i></div><div class="t">allaqachon, oldin</div></div>
+<div class="e" data-s="6" data-p="n v" data-l="a"><div class="w"><b>answer</b> <i>n., v.</i></div><div class="t">javob, javob bermoq</div></div>
+<div class="e" data-s="6" data-p="v" data-l="a"><div class="w"><b>arise</b> <i>v.</i></div><div class="t">paydo boʻlmoq, kelib chiqmoq, yuzaga kelmoq</div></div>
+<div class="e" data-s="6" data-p="n" data-l="a"><div class="w"><b>article</b> <i>n.</i></div><div class="t">maqola, buyum, modda</div></div>
+<div class="e" data-s="6" data-p="n v" data-l="a"><div class="w"><b>attack</b> <i>v., n.</i></div><div class="t">hujum qilmoq, tanqid qilmoq, hujum</div></div>
+<div class="e" data-s="6" data-p="n" data-l="a"><div class="w"><b>attention</b> <i>n.</i></div><div class="t">eʼtibor, diqqat</div></div>
+<div class="e" data-s="6" data-p="n" data-l="a"><div class="w"><b>author</b> <i>n.</i></div><div class="t">muallif, yozuvchi</div></div>
+<div class="e" data-s="6" data-p="v" data-l="a"><div class="w"><b>avoid</b> <i>v.</i></div><div class="t">qochmoq, chetlab oʻtmoq, yoʻl qoʻymaslik</div></div>
+<div class="e" data-s="6" data-p="n" data-l="b"><div class="w"><b>balance</b> <i>n.</i></div><div class="t">muvozanat, balans</div></div>
+<div class="e" data-s="6" data-p="v" data-l="b"><div class="w"><b>behave</b> <i>v.</i></div><div class="t">oʻzini tutmoq, harakat qilmoq</div></div>
+<div class="e" data-s="6" data-p="n" data-l="b"><div class="w"><b>benefit</b> <i>n.</i></div><div class="t">foyda, naf, imtiyoz</div></div>
+<div class="e" data-s="6" data-p="adv prep" data-l="b"><div class="w"><b>beyond</b> <i>prep., adv.</i></div><div class="t">-dan narida, tashqarisida, doirasidan chiqib</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="b"><div class="w"><b>broad</b> <i>adj.</i></div><div class="t">keng, katta, umumiy</div></div>
+<div class="e" data-s="6" data-p="n" data-l="c"><div class="w"><b>centre</b> <i>n.</i></div><div class="t">markaz</div></div>
+<div class="e" data-s="6" data-p="n" data-l="c"><div class="w"><b>circumstance</b> <i>n.</i></div><div class="t">sharoit, holat, vaziyat</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="c"><div class="w"><b>clear</b> <i>adj.</i></div><div class="t">aniq, ravshan, tushunarli</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="c"><div class="w"><b>closely</b> <i>adv.</i></div><div class="t">yaqindan, diqqat bilan</div></div>
+<div class="e" data-s="6" data-p="n" data-l="c"><div class="w"><b>code</b> <i>n.</i></div><div class="t">kod, qoida, kodlash</div></div>
+<div class="e" data-s="6" data-p="v" data-l="c"><div class="w"><b>combine</b> <i>v.</i></div><div class="t">birlashtirmoq, qoʻshmoq, uygʻunlashtirmoq</div></div>
+<div class="e" data-s="6" data-p="v" data-l="c"><div class="w"><b>concentrate</b> <i>v.</i></div><div class="t">diqqatni jamlamoq, toʻplamoq</div></div>
+<div class="e" data-s="6" data-p="v" data-l="c"><div class="w"><b>conclude</b> <i>v.</i></div><div class="t">xulosa qilmoq, yakunlamoq</div></div>
+<div class="e" data-s="6" data-p="v" data-l="c"><div class="w"><b>consider</b> <i>v.</i></div><div class="t">hisoblamoq, oʻylab koʻrmoq, eʼtiborga olmoq</div></div>
+<div class="e" data-s="6" data-p="n" data-l="c"><div class="w"><b>content</b> <i>n.</i></div><div class="t">mazmun, tarkib</div></div>
+<div class="e" data-s="6" data-p="v" data-l="d"><div class="w"><b>deal</b> <i>v.</i></div><div class="t">muomala qilmoq, shugʻullanmoq, kelishmoq</div></div>
+<div class="e" data-s="6" data-p="n v" data-l="d"><div class="w"><b>decline</b> <i>n., v.</i></div><div class="t">pasayish, pasaymoq, rad etmoq</div></div>
+<div class="e" data-s="6" data-p="n" data-l="d"><div class="w"><b>department</b> <i>n.</i></div><div class="t">boʻlim, kafedra, departament</div></div>
+<div class="e" data-s="6" data-p="n" data-l="d"><div class="w"><b>description</b> <i>n.</i></div><div class="t">tasvir, taʼrif, bayon</div></div>
+<div class="e" data-s="6" data-p="v" data-l="d"><div class="w"><b>destroy</b> <i>v.</i></div><div class="t">yoʻq qilmoq, vayron qilmoq</div></div>
+<div class="e" data-s="6" data-p="v" data-l="d"><div class="w"><b>differ</b> <i>v.</i></div><div class="t">farq qilmoq, farqlanmoq</div></div>
+<div class="e" data-s="6" data-p="v" data-l="d"><div class="w"><b>discover</b> <i>v.</i></div><div class="t">kashf qilmoq, aniqlamoq</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="e"><div class="w"><b>easily</b> <i>adv.</i></div><div class="t">oson, bemalol</div></div>
+<div class="e" data-s="6" data-p="n v" data-l="e"><div class="w"><b>end</b> <i>n., v.</i></div><div class="t">oxir, yakun, tugamoq, tugatmoq</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="e"><div class="w"><b>entirely</b> <i>adv.</i></div><div class="t">butunlay, toʻliq</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="e"><div class="w"><b>essential</b> <i>adj.</i></div><div class="t">zarur, muhim, asosiy</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="e"><div class="w"><b>exactly</b> <i>adv.</i></div><div class="t">aynan, aniq, toʻgʻri</div></div>
+<div class="e" data-s="6" data-p="n" data-l="e"><div class="w"><b>exam</b> <i>n.</i></div><div class="t">imtihon</div></div>
+<div class="e" data-s="6" data-p="v" data-l="e"><div class="w"><b>explore</b> <i>v.</i></div><div class="t">tadqiq qilmoq, oʻrganmoq, izlanmoq</div></div>
+<div class="e" data-s="6" data-p="v" data-l="f"><div class="w"><b>fail</b> <i>v.</i></div><div class="t">muvaffaqiyatsizlikka uchramoq, uddalay olmaslik, buzilmoq</div></div>
+<div class="e" data-s="6" data-p="v" data-l="f"><div class="w"><b>find</b> <i>v.</i></div><div class="t">topmoq, aniqlamoq</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="f"><div class="w"><b>fundamental</b> <i>adj.</i></div><div class="t">asosiy, tub, fundamental</div></div>
+<div class="e" data-s="6" data-p="v" data-l="g"><div class="w"><b>grow</b> <i>v.</i></div><div class="t">oʻsmoq, oʻstirmoq, rivojlanmoq</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="h"><div class="w"><b>hopefully</b> <i>adv.</i></div><div class="t">umid qilamizki, ehtimol</div></div>
+<div class="e" data-s="6" data-p="v" data-l="i"><div class="w"><b>identify</b> <i>v.</i></div><div class="t">aniqlamoq, tanimoq, belgilab olmoq</div></div>
+<div class="e" data-s="6" data-p="v" data-l="i"><div class="w"><b>imply</b> <i>v.</i></div><div class="t">nazarda tutmoq, anglatmoq, ishora qilmoq</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="i"><div class="w"><b>increasingly</b> <i>adv.</i></div><div class="t">tobora, borgan sari</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="i"><div class="w"><b>indeed</b> <i>adv.</i></div><div class="t">haqiqatan ham, darhaqiqat, albatta</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="i"><div class="w"><b>initial</b> <i>adj.</i></div><div class="t">dastlabki, boshlangʻich</div></div>
+<div class="e" data-s="6" data-p="v" data-l="i"><div class="w"><b>interpret</b> <i>v.</i></div><div class="t">talqin qilmoq, izohlamoq, sharhlamoq</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="i"><div class="w"><b>involved</b> <i>adj.</i></div><div class="t">ishtirok etgan, jalb qilingan, band</div></div>
+<div class="e" data-s="6" data-p="n v" data-l="l"><div class="w"><b>label</b> <i>v., n.</i></div><div class="t">yorliq, belgilamoq, nomlamoq</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="l"><div class="w"><b>limited</b> <i>adj.</i></div><div class="t">cheklangan, chegaralangan</div></div>
+<div class="e" data-s="6" data-p="n v" data-l="l"><div class="w"><b>link</b> <i>v., n.</i></div><div class="t">bogʻlamoq, bogʻliqlik, havola</div></div>
+<div class="e" data-s="6" data-p="v" data-l="m"><div class="w"><b>maintain</b> <i>v.</i></div><div class="t">saqlab turmoq, qoʻllab-quvvatlamoq, taʼkidlamoq</div></div>
+<div class="e" data-s="6" data-p="n" data-l="m"><div class="w"><b>majority</b> <i>n.</i></div><div class="t">koʻpchilik, katta qism</div></div>
+<div class="e" data-s="6" data-p="det pron" data-l="m"><div class="w"><b>many</b> <i>det./pron.</i></div><div class="t">koʻp, koʻplab</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="m"><div class="w"><b>mental</b> <i>adj.</i></div><div class="t">aqliy, ruhiy</div></div>
+<div class="e" data-s="6" data-p="n" data-l="m"><div class="w"><b>moment</b> <i>n.</i></div><div class="t">lahza, payt, daqiqa</div></div>
+<div class="e" data-s="6" data-p="n" data-l="m"><div class="w"><b>motivation</b> <i>n.</i></div><div class="t">motivatsiya, ragʻbat, sabab</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="n"><div class="w"><b>nevertheless</b> <i>adv.</i></div><div class="t">shunga qaramay, baribir</div></div>
+<div class="e" data-s="6" data-p="n" data-l="o"><div class="w"><b>option</b> <i>n.</i></div><div class="t">variant, tanlov, imkoniyat</div></div>
+<div class="e" data-s="6" data-p="n" data-l="o"><div class="w"><b>organization</b> <i>n.</i></div><div class="t">tashkilot, tashkil etish</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="p"><div class="w"><b>partly</b> <i>adv.</i></div><div class="t">qisman, bir qismi</div></div>
+<div class="e" data-s="6" data-p="v" data-l="p"><div class="w"><b>perform</b> <i>v.</i></div><div class="t">bajarmoq, ijro etmoq, ish bermoq</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="p"><div class="w"><b>perhaps</b> <i>adv.</i></div><div class="t">ehtimol, balki</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="p"><div class="w"><b>popular</b> <i>adj.</i></div><div class="t">mashhur, ommabop</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="p"><div class="w"><b>precisely</b> <i>adv.</i></div><div class="t">aynan, aniq</div></div>
+<div class="e" data-s="6" data-p="v" data-l="p"><div class="w"><b>prefer</b> <i>v.</i></div><div class="t">afzal koʻrmoq</div></div>
+<div class="e" data-s="6" data-p="n" data-l="p"><div class="w"><b>progress</b> <i>n.</i></div><div class="t">taraqqiyot, yutuq, oldinga siljish</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="p"><div class="w"><b>pure</b> <i>adj.</i></div><div class="t">sof, toza, mutlaq</div></div>
+<div class="e" data-s="6" data-p="n v" data-l="q"><div class="w"><b>quote</b> <i>v., n.</i></div><div class="t">iqtibos keltirmoq, iqtibos</div></div>
+<div class="e" data-s="6" data-p="v" data-l="r"><div class="w"><b>reach</b> <i>v.</i></div><div class="t">yetib bormoq, erishmoq, qoʻl yetkazmoq</div></div>
+<div class="e" data-s="6" data-p="n" data-l="r"><div class="w"><b>recognition</b> <i>n.</i></div><div class="t">eʼtirof, tanish, tan olish</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="r"><div class="w"><b>relevant</b> <i>adj.</i></div><div class="t">dolzarb, tegishli, aloqador</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="r"><div class="w"><b>roughly</b> <i>adv.</i></div><div class="t">taxminan, qoʻpol tarzda</div></div>
+<div class="e" data-s="6" data-p="n" data-l="s"><div class="w"><b>sample</b> <i>n.</i></div><div class="t">namuna, tanlanma, namuna olmoq</div></div>
+<div class="e" data-s="6" data-p="adv" data-l="s"><div class="w"><b>secondly</b> <i>adv.</i></div><div class="t">ikkinchidan</div></div>
+<div class="e" data-s="6" data-p="n" data-l="s"><div class="w"><b>section</b> <i>n.</i></div><div class="t">boʻlim, qism</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="s"><div class="w"><b>sexual</b> <i>adj.</i></div><div class="t">jinsiy</div></div>
+<div class="e" data-s="6" data-p="n v" data-l="s"><div class="w"><b>sign</b> <i>n., v.</i></div><div class="t">belgi, imzo, imzo qoʻymoq</div></div>
+<div class="e" data-s="6" data-p="n" data-l="s"><div class="w"><b>situation</b> <i>n.</i></div><div class="t">vaziyat, holat, sharoit</div></div>
+<div class="e" data-s="6" data-p="n" data-l="s"><div class="w"><b>space</b> <i>n.</i></div><div class="t">boʻshliq, joy, fazo, kosmos</div></div>
+<div class="e" data-s="6" data-p="v" data-l="s"><div class="w"><b>split</b> <i>v.</i></div><div class="t">boʻlmoq, boʻlinish, ajratmoq</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="s"><div class="w"><b>stable</b> <i>adj.</i></div><div class="t">barqaror, turgʻun, mustahkam</div></div>
+<div class="e" data-s="6" data-p="n" data-l="s"><div class="w"><b>strength</b> <i>n.</i></div><div class="t">kuch, quvvat, mustahkamlik, afzallik</div></div>
+<div class="e" data-s="6" data-p="n" data-l="s"><div class="w"><b>style</b> <i>n.</i></div><div class="t">uslub, tarz, stil</div></div>
+<div class="e" data-s="6" data-p="n" data-l="s"><div class="w"><b>symbol</b> <i>n.</i></div><div class="t">belgi, ramz, simvol</div></div>
+<div class="e" data-s="6" data-p="n" data-l="t"><div class="w"><b>teacher</b> <i>n.</i></div><div class="t">oʻqituvchi, ustoz</div></div>
+<div class="e" data-s="6" data-p="n" data-l="t"><div class="w"><b>trace</b> <i>n.</i></div><div class="t">iz, asorat, izidan bormoq</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="t"><div class="w"><b>traditional</b> <i>adj.</i></div><div class="t">anʼanaviy</div></div>
+<div class="e" data-s="6" data-p="v" data-l="t"><div class="w"><b>treat</b> <i>v.</i></div><div class="t">davolamoq, munosabatda boʻlmoq, qayta ishlamoq</div></div>
+<div class="e" data-s="6" data-p="n" data-l="t"><div class="w"><b>trend</b> <i>n.</i></div><div class="t">tendensiya, yoʻnalish, meyl</div></div>
+<div class="e" data-s="6" data-p="n v" data-l="t"><div class="w"><b>trust</b> <i>n., v.</i></div><div class="t">ishonch, ishonmoq</div></div>
+<div class="e" data-s="6" data-p="adj" data-l="u"><div class="w"><b>upper</b> <i>adj.</i></div><div class="t">yuqori, yuqoridagi</div></div>
+<div class="e" data-s="6" data-p="v" data-l="v"><div class="w"><b>vary</b> <i>v.</i></div><div class="t">oʻzgarmoq, turlicha boʻlmoq, farq qilmoq</div></div>
+<div class="e" data-s="6" data-p="det pron" data-l="w"><div class="w"><b>whatever</b> <i>det./pron.</i></div><div class="t">nima boʻlsa ham, har qanday</div></div>
+</div></section>
+<div class="empty" id="empty">Hech narsa topilmadi.</div>
+<footer>
+<img class="awa-foot" src="data:image/webp;base64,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" width="200" height="107" alt="AWA — Alisher’s Word Academy logotipi" loading="lazy"><p class="who">© Rahimov Alisher · AWA (Alisher’s Word Academy) · Oʻzbekcha tarjima</p>
+<p>The Oxford Phrasal Academic Lexicon™ — Oxford University Press belgisi. Inglizcha roʻyxat © Oxford University Press.</p>
+<details open><summary>Manba haqida (original)</summary>
+<p>OPAL has been created with reference to the following corpora: the Oxford Corpus of Academic English (OCAE), the fiction subcorpus of the Oxford English Corpus (OEC), the spoken element of the British National Corpus (BNC) and a subset of the British Academic Spoken English (BASE) corpus, developed within the University of Warwick and for which relevant permissions have been obtained. BASE was developed at the Universities of Warwick and Reading under the directorship of Hilary Nesi and Paul Thompson. Corpus development of BASE was assisted by funding from BALEAP, EURALEX, the British Academy and the Arts and Humanities Research Council.</p></details>
+</footer>
+</main>
+<script>
+(function(){
+var norm=function(s){return s.toLowerCase().replace(/[ʻʼ'’`‘]/g,"'")};
+var E=[].slice.call(document.querySelectorAll('.e')),S=[].slice.call(document.querySelectorAll('.level'));
+var onlyMk=false;
+E.forEach(function(e){e._s=norm(e.textContent);e._sub=e.dataset.s;e._pos=' '+e.dataset.p+' ';e._l=e.dataset.l});
+var st={q:'',sub:'',pos:'',l:''},q=document.getElementById('q');
+function run(){
+ var v=norm(q.value.trim()),n=0;st.q=v;
+ var cs={};S.forEach(function(s){cs[s.dataset.s]=0});
+ E.forEach(function(e){
+  var ok=(!v||e._s.indexOf(v)>-1)&&(!onlyMk||e.classList.contains('mk'))&&(!st.sub||e._sub===st.sub)&&(!st.pos||e._pos.indexOf(' '+st.pos+' ')>-1)&&(!st.l||e._l===st.l);
+  e.style.display=ok?'':'none';if(ok){n++;cs[e._sub]++}});
+ S.forEach(function(s){var c=cs[s.dataset.s];s.style.display=c?'':'none';s.querySelector('.cnt').textContent=c+' ta'});
+ document.getElementById('shown').textContent=n;document.getElementById('shown2').textContent=n;
+ document.getElementById('empty').style.display=n?'none':'block';
+}
+q.addEventListener('input',run);
+run();
+/* belgilash (✓) va yashirish */
+var LS='opal_opal_spoken_single_words_belgilar_v1',saved={},mkc=document.getElementById('mkc');
+try{JSON.parse(localStorage.getItem(LS)||'[]').forEach(function(k){saved[k]=1})}catch(x){}
+function persist(){try{localStorage.setItem(LS,JSON.stringify(Object.keys(saved)))}catch(x){}}
+function cnt(){mkc.textContent=document.querySelectorAll('.e.mk').length}
+E.forEach(function(e){
+ var lv=e.closest('.level').id;
+ e._k=lv+'|'+e.querySelector('.w').textContent.trim()+'|'+e.querySelector('.t').textContent.trim();
+ var b=document.createElement('button');b.type='button';b.className='k';
+ b.title='Esdan chiqdi — belgilash';b.setAttribute('aria-label','Esdan chiqdi deb belgilash');
+ var on=!!saved[e._k];b.setAttribute('aria-pressed',on);if(on)e.classList.add('mk');
+ e.appendChild(b);
+});
+cnt();
+var mode='',bEn=document.getElementById('hEn'),bTr=document.getElementById('hTr'),bMk=document.getElementById('onlyMk');
+function setMode(m){
+ mode=m;
+ document.body.classList.toggle('hide-en',m==='en');
+ document.body.classList.toggle('hide-tr',m==='tr');
+ [].forEach.call(document.querySelectorAll('.e.pk'),function(e){e.classList.remove('pk')});
+ bEn.classList.toggle('on',m==='en');bEn.setAttribute('aria-pressed',m==='en');
+ bTr.classList.toggle('on',m==='tr');bTr.setAttribute('aria-pressed',m==='tr');
+ bEn.textContent=m==='en'?'Inglizchani koʻrsatish':'Inglizchani yashirish';
+ bTr.textContent=m==='tr'?'Tarjimani koʻrsatish':'Tarjimani yashirish';
+}
+bEn.addEventListener('click',function(){setMode(mode==='en'?'':'en')});
+bTr.addEventListener('click',function(){setMode(mode==='tr'?'':'tr')});
+bMk.addEventListener('click',function(){onlyMk=!onlyMk;bMk.classList.toggle('on',onlyMk);bMk.setAttribute('aria-pressed',onlyMk);run()});
+document.getElementById('clrMk').addEventListener('click',function(){
+ if(!confirm('Barcha belgilar oʻchirilsinmi?'))return;
+ saved={};persist();
+ E.forEach(function(e){e.classList.remove('mk');e.querySelector('.k').setAttribute('aria-pressed','false')});
+ cnt();run();
+});
+document.querySelector('main').addEventListener('click',function(ev){
+ var b=ev.target.closest('.k');
+ if(b){
+  var e=b.parentNode,on=!e.classList.contains('mk');
+  e.classList.toggle('mk',on);b.setAttribute('aria-pressed',on);
+  if(on)saved[e._k]=1;else delete saved[e._k];
+  persist();cnt();return;
+ }
+ var r=ev.target.closest('.e');
+ if(r&&mode)r.classList.toggle('pk');
+});
+})();
+</script>
+</body>
+</html>
